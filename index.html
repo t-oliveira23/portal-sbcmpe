@@ -65,30 +65,13 @@
     }
   </style>
 </head>
-<body class="bg-white text-spcm-slate antialiased selection:bg-spcm-navy selection:text-white">
-
-  <!-- Barra Superior Institucional -->
-  <div class="bg-spcm-navyDark text-white/90 text-xs py-2 border-b border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
-      <div class="flex items-center gap-2">
-        <span class="inline-block w-2 h-2 rounded-full bg-spcm-gold"></span>
-        <span>Regional Oficial da <strong>Sociedade Brasileira de Clínica Médica (SBCM)</strong> · Pernambuco</span>
-      </div>
-      <div class="flex items-center gap-5 font-medium">
-        <a href="especialistas.html" class="hover:text-spcm-gold transition">Validar RQE</a>
-        <a href="#ligas" class="hover:text-spcm-gold transition">Ligas Acadêmicas</a>
-        <a href="#contato" class="hover:text-spcm-gold transition">Imprensa & Contato</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Cabeçalho Principal (Fundo Branco para recorte limpo da Logo) -->
+<!-- Cabeçalho Principal (Fundo Branco para recorte limpo da Logo) -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-20">
         
         <!-- Logo Oficial + Fallback Tipográfico Inteligente -->
-        <a href="#" class="flex items-center gap-3 group">
+        <a href="index.html" class="flex items-center gap-3 group">
           <img 
             src="./logo-spcm.png" 
             alt="SPCM - Sociedade Pernambucana de Clínica Médica" 
@@ -108,9 +91,10 @@
           </div>
         </a>
 
-        <!-- Menu Desktop -->
-        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-spcm-navy">
-          <a href="#institucional" class="hover:text-spcm-green transition">A Sociedade</a>
+        <!-- Menu Desktop Unificado -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-spcm-navy">
+          <a href="index.html" class="text-spcm-green font-bold border-b-2 border-spcm-green pb-1">Início</a>
+          <a href="diretoria.html" class="hover:text-spcm-green transition">Diretoria</a>
           <a href="#publicacoes" class="hover:text-spcm-green transition">Publicações</a>
           <a href="#eventos" class="hover:text-spcm-green transition">Eventos</a>
           <a href="especialistas.html" class="hover:text-spcm-green transition">Especialistas</a>
@@ -138,14 +122,14 @@
       </div>
     </div>
 
-    <!-- Menu Mobile -->
+    <!-- Menu Mobile Unificado -->
     <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 text-sm font-semibold text-spcm-navy">
-      <a href="#institucional" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">A Sociedade</a>
-      <a href="#publicacoes" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Publicações e Críticas de Estudos</a>
-      <a href="#eventos" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Agenda Científica e Eventos</a>
-      <a href="especialistas.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Diretório de Especialistas</a>
-      <a href="#ligas" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Ligas Acadêmicas</a>
-      <a href="#contato" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Contato</a>
+      <a href="index.html" class="block py-2 px-3 rounded-lg bg-spcm-ice text-spcm-green font-bold">Início</a>
+      <a href="diretoria.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Diretoria</a>
+      <a href="#publicacoes" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Publicações</a>
+      <a href="#eventos" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Eventos</a>
+      <a href="especialistas.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Especialistas</a>
+      <a href="#ligas" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Ligas</a>
     </div>
 
     <!-- Filete Tricolor da Identidade Visual -->
