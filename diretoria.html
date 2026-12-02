@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diretoria e Governança | SPCM - Sociedade Pernambucana de Clínica Médica</title>
+  <meta name="description" content="Conheça a Diretoria Executiva, Comissões Científicas e documentos institucionais da Sociedade Pernambucana de Clínica Médica (SPCM / SBCM-PE)." />
+
+  <!-- Google Fonts: Montserrat, Roboto Slab e Source Serif 4 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Roboto+Slab:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Configuração Oficial SPCM -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            spcm: {
+              navy: '#162B66',
+              navyDark: '#0E1D47',
+              green: '#008735',
+              greenHover: '#006E2B',
+              gold: '#EAB308',
+              red: '#DC2626',
+              ice: '#F4F6FA',
+              slate: '#1E293B',
+            }
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+            slab: ['"Roboto Slab"', 'serif'],
+            serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .filete-tricolor {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to bottom,
+        #ED1C24 0%, #ED1C24 33.33%,
+        #FFF200 33.33%, #FFF200 66.66%,
+        #009B3A 66.66%, #009B3A 100%
+      );
+    }
+    .bg-medical-pattern {
+      background-color: #162B66;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-white text-spcm-slate antialiased selection:bg-spcm-navy selection:text-white">
+
+  <!-- Barra Superior Institucional -->
+  <div class="bg-spcm-navyDark text-white/90 text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-spcm-gold"></span>
+        <span>Regional Oficial da <strong>Sociedade Brasileira de Clínica Médica (SBCM)</strong> · Pernambuco</span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="especialistas.html" class="hover:text-spcm-gold transition">Validar RQE</a>
+        <a href="index.html#ligas" class="hover:text-spcm-gold transition">Ligas Acadêmicas</a>
+        <a href="index.html#contato" class="hover:text-spcm-gold transition">Imprensa & Contato</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho Principal -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="index.html" class="flex items-center gap-3 group">
+          <img 
+            src="./logo-spcm.png" 
+            alt="SPCM - Sociedade Pernambucana de Clínica Médica" 
+            class="h-14 w-auto object-contain"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+          />
+          <div id="logo-fallback" class="hidden flex items-center gap-3">
+            <div class="w-11 h-11 rounded-lg bg-spcm-navy flex flex-col items-center justify-center text-white relative overflow-hidden shadow-sm">
+              <span class="text-spcm-gold text-xs leading-none mb-0.5">★</span>
+              <span class="font-slab font-bold text-xs tracking-tight">SPCM</span>
+              <div class="filete-tricolor absolute bottom-0 left-0"></div>
+            </div>
+            <div>
+              <span class="block font-slab font-bold text-xl text-spcm-navy leading-none tracking-tight">SPCM</span>
+              <span class="block text-[10px] font-bold text-spcm-navy/80 uppercase tracking-wider mt-0.5">Sociedade Pernambucana<br>de Clínica Médica</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Menu Desktop (Diretoria ativa) -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-spcm-navy">
+          <a href="index.html" class="hover:text-spcm-green transition">Início</a>
+          <a href="diretoria.html" class="text-spcm-green font-bold border-b-2 border-spcm-green pb-1">Diretoria</a>
+          <a href="index.html#publicacoes" class="hover:text-spcm-green transition">Publicações</a>
+          <a href="index.html#eventos" class="hover:text-spcm-green transition">Eventos</a>
+          <a href="especialistas.html" class="hover:text-spcm-green transition">Especialistas</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a 
+            href="index.html#seja-socio"
+            class="bg-spcm-green hover:bg-spcm-greenHover text-white font-bold text-sm px-5 py-2.5 rounded-lg shadow-sm transition flex items-center gap-2"
+          >
+            <i data-lucide="user-plus" class="w-4 h-4"></i>
+            <span>Seja Sócio</span>
+          </a>
+
+          <button 
+            id="mobile-menu-btn"
+            aria-label="Abrir menu"
+            class="lg:hidden p-2 rounded-lg text-spcm-navy hover:bg-spcm-ice transition"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 text-sm font-semibold text-spcm-navy">
+      <a href="index.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Início</a>
+      <a href="diretoria.html" class="block py-2 px-3 rounded-lg bg-spcm-ice text-spcm-green font-bold">Diretoria e Governança</a>
+      <a href="index.html#publicacoes" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Publicações</a>
+      <a href="index.html#eventos" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Agenda Científica e Eventos</a>
+      <a href="especialistas.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Diretório de Especialistas</a>
+    </div>
+
+    <div class="filete-tricolor"></div>
+  </header>
+
+  <!-- Cabeçalho Interno da Página -->
+  <section class="bg-medical-pattern text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-16">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-white/70 mb-4 font-medium">
+        <a href="index.html" class="hover:text-white transition">Início</a>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        <span class="text-spcm-gold font-semibold">A Sociedade e Diretoria</span>
+      </nav>
+
+      <div class="max-w-3xl space-y-4">
+        <span class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-3 py-1 rounded-full text-xs font-bold tracking-wider text-spcm-gold uppercase">
+          Governança Institucional · Regional SBCM-PE
+        </span>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+          Diretoria Executiva e Comissões
+        </h1>
+        <p class="font-serif text-base sm:text-lg text-white/90 leading-relaxed">
+          Conheça os médicos clínicos responsáveis pela gestão institucional, produção científica, defesa profissional e integração acadêmica da Sociedade Pernambucana de Clínica Médica.
+        </p>
+      </div>
+    </div>
+    <div class="filete-tricolor"></div>
+  </section>
+
+  <!-- DIRETORIA EXECUTIVA (Renderizada automaticamente via lista editável no final) -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 border-b border-slate-200 pb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Gestão Atual</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Diretoria Executiva</h2>
+        </div>
+        <span class="font-slab font-bold text-sm text-spcm-navy bg-spcm-ice px-4 py-2 rounded-lg border border-slate-200">
+          Filiada à SBCM · AMB
+        </span>
+      </div>
+
+      <!-- Grade preenchida pelo JavaScript -->
+      <div id="diretoria-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- COMISSÕES CIENTÍFICAS E TEMÁTICAS -->
+  <section class="py-16 bg-spcm-ice border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Eixos de Atuação</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Comissões Científicas e Acadêmicas</h2>
+        <p class="font-serif text-slate-600 text-base mt-2">
+          Frentes permanentes dedicadas ao avanço técnico da Medicina Interna e à formação médica em Pernambuco.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 sm:p-7 rounded-xl border border-slate-200 shadow-xs space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-spcm-navy text-white flex items-center justify-center shrink-0">
+              <i data-lucide="microscope" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-lg text-spcm-navy">Comissão Científica e Educação Continuada</h3>
+          </div>
+          <p class="font-serif text-sm text-slate-600 leading-relaxed">
+            Curadoria temática do Congresso Pernambucano de Clínica Médica (CPCM), revisão de ensaios clínicos, elaboração de protocolos assistenciais e orientação para a Prova de Título de Especialista.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 sm:p-7 rounded-xl border border-slate-200 shadow-xs space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-spcm-green text-white flex items-center justify-center shrink-0">
+              <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-lg text-spcm-navy">Comissão de Residências Médicas e Ligas</h3>
+          </div>
+          <p class="font-serif text-sm text-slate-600 leading-relaxed">
+            Articulação entre preceptores dos programas de Residência em Clínica Médica do estado, reuniões clínicas inter-hospitalares e credenciamento oficial das Ligas Acadêmicas de Pernambuco.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 sm:p-7 rounded-xl border border-slate-200 shadow-xs space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-spcm-gold text-spcm-navy flex items-center justify-center shrink-0">
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-lg text-spcm-navy">Comissão de Defesa Profissional</h3>
+          </div>
+          <p class="font-serif text-sm text-slate-600 leading-relaxed">
+            Valorização do médico clínico nas equipes hospitalares e ambulatoriais, combate à precarização do trabalho médico e promoção da prevenção quaternária contra cascatas diagnósticas desnecessárias.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 sm:p-7 rounded-xl border border-slate-200 shadow-xs space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-spcm-red text-white flex items-center justify-center shrink-0">
+              <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-lg text-spcm-navy">Medicina Hospitalar e Cuidados Paliativos</h3>
+          </div>
+          <p class="font-serif text-sm text-slate-600 leading-relaxed">
+            Fomento às boas práticas de transição de cuidado, desprescrição segura, abordagem centrada na pessoa e integração precoce de cuidados paliativos na prática clínica diária.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSPARÊNCIA E DOCUMENTOS INSTITUCIONAIS -->
+  <section id="transparencia" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Transparência</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Estatuto e Documentos Oficiais</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-5">
+        <div class="border border-slate-200 rounded-xl p-5 flex items-start justify-between gap-4 hover:border-spcm-navy/40 transition">
+          <div class="space-y-1">
+            <span class="text-[11px] font-bold uppercase text-spcm-navy bg-spcm-ice px-2 py-0.5 rounded">Normativo</span>
+            <h3 class="font-bold text-sm text-spcm-navy pt-1">Estatuto Social da SPCM</h3>
+            <p class="text-xs text-slate-500">Diretrizes de governança e representação estadual.</p>
+          </div>
+          <a href="mailto:spcm.oficial@gmail.com?subject=Solicitacao%20Estatuto%20SPCM" title="Solicitar documento à secretaria" class="p-2.5 rounded-lg bg-spcm-ice text-spcm-navy hover:bg-spcm-navy hover:text-white transition shrink-0">
+            <i data-lucide="file-text" class="w-5 h-5"></i>
+          </a>
+        </div>
+
+        <div class="border border-slate-200 rounded-xl p-5 flex items-start justify-between gap-4 hover:border-spcm-navy/40 transition">
+          <div class="space-y-1">
+            <span class="text-[11px] font-bold uppercase text-spcm-green bg-spcm-green/10 px-2 py-0.5 rounded">Acadêmico</span>
+            <h3 class="font-bold text-sm text-spcm-navy pt-1">Edital de Ligas Acadêmicas</h3>
+            <p class="text-xs text-slate-500">Critérios de credenciamento e calendário anual.</p>
+          </div>
+          <a href="mailto:spcm.oficial@gmail.com?subject=Credenciamento%20Liga%20Academica" title="Solicitar edital" class="p-2.5 rounded-lg bg-spcm-ice text-spcm-navy hover:bg-spcm-navy hover:text-white transition shrink-0">
+            <i data-lucide="file-text" class="w-5 h-5"></i>
+          </a>
+        </div>
+
+        <div class="border border-slate-200 rounded-xl p-5 flex items-start justify-between gap-4 hover:border-spcm-navy/40 transition">
+          <div class="space-y-1">
+            <span class="text-[11px] font-bold uppercase text-spcm-navy bg-spcm-gold/25 px-2 py-0.5 rounded">Institucional</span>
+            <h3 class="font-bold text-sm text-spcm-navy pt-1">Mídia Kit e Patrocínios</h3>
+            <p class="text-xs text-slate-500">Cotas institucionais para congressos e simpósios.</p>
+          </div>
+          <a href="mailto:spcm.oficial@gmail.com?subject=Midia%20Kit%20SPCM" title="Solicitar mídia kit" class="p-2.5 rounded-lg bg-spcm-ice text-spcm-navy hover:bg-spcm-navy hover:text-white transition shrink-0">
+            <i data-lucide="file-text" class="w-5 h-5"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé Institucional -->
+  <footer class="bg-spcm-navyDark text-white/85">
+    <div class="filete-tricolor"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-white/10">
+        <div>
+          <span class="font-slab font-bold text-xl text-white tracking-tight">SPCM</span>
+          <p class="font-serif text-sm text-white/75 mt-1">
+            Sociedade Pernambucana de Clínica Médica · Regional Oficial SBCM.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-sm font-medium text-white/80">
+          <a href="index.html" class="hover:text-spcm-gold transition">Início</a>
+          <a href="diretoria.html" class="hover:text-spcm-gold transition">Diretoria</a>
+          <a href="especialistas.html" class="hover:text-spcm-gold transition">Especialistas</a>
+          <a href="index.html#publicacoes" class="hover:text-spcm-gold transition">Publicações</a>
+          <a href="index.html#contato" class="hover:text-spcm-gold transition">Contato</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/60">
+        <p>© 2026 Sociedade Pernambucana de Clínica Médica (SPCM). Todos os direitos reservados.</p>
+        <p>Rua Oswaldo Cruz, 393 — Boa Vista, Recife/PE · spcm.oficial@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LISTA EDITÁVEL DA DIRETORIA (Basta alterar nomes, cargos e mini-currículos aqui) -->
+  <script>
+    const diretoriaData = [
+      {
+        cargo: "Presidente",
+        destaque: true,
+        iniciais: "PR",
+        nome: "Dr(a). [Nome do Presidente]",
+        registro: "CRM-PE 00000 · RQE 00000",
+        bio: "Especialista em Clínica Médica (SBCM/AMB). Preceptor(a) de Residência Médica e atuação em Medicina Hospitalar em Pernambuco."
+      },
+      {
+        cargo: "Vice-Presidente",
+        destaque: true,
+        iniciais: "VP",
+        nome: "Dr(a). [Nome do Vice-Presidente]",
+        registro: "CRM-PE 00000 · RQE 00000",
+        bio: "Especialista em Clínica Médica. Dedicação ao ensino médico, preceptoria clínica e gestão assistencial."
+      },
+      {
+        cargo: "Diretor(a) Científico(a)",
+        destaque: false,
+        iniciais: "DC",
+        nome: "Dr(a). [Nome do Dir. Científico]",
+        registro: "CRM-PE 00000 · RQE 00000",
+        bio: "Coordenação da programação científica do CPCM, publicações técnicas e fomento à Medicina Baseada em Evidências."
+      },
+      {
+        cargo: "1º Secretário(a)",
+        destaque: false,
+        iniciais: "1S",
+        nome: "Dr(a). [Nome do 1º Secretário]",
+        registro: "CRM-PE 00000 · RQE 00000",
+        bio: "Gestão administrativa, relacionamento com associados e articulação institucional com a SBCM nacional."
+      },
+      {
+        cargo: "2º Secretário(a)",
+        destaque: false,
+        iniciais: "2S",
+        nome: "Dr(a). [Nome do 2º Secretário]",
+        registro: "CRM-PE 00000 · RQE 00000",
+        bio: "Apoio à secretaria executiva, registros institucionais e organização das reuniões clínicas."
+      },
+      {
+        cargo: "1º Tesoureiro(a)",
+        destaque: false,
+        iniciais: "1T",
+        nome: "Dr(a). [Nome do 1º Tesoureiro]",
+        registro: "CRM-PE 00000 · RQE 00000",
+        bio: "Gestão financeira, prestação de contas e sustentabilidade dos projetos científicos da Sociedade."
+      },
+      {
+        cargo: "2º Tesoureiro(a)",
+        destaque: false,
+        iniciais: "2T",
+        nome: "Dr(a). [Nome do 2º Tesoureiro]",
+        registro: "CRM-PE 00000 · RQE 00000",
+        bio: "Suporte à gestão orçamentária e viabilização de eventos estaduais e regionais."
+      },
+      {
+        cargo: "Diretor(a) de Ligas e Ensino",
+        destaque: false,
+        iniciais: "DL",
+        nome: "Dr(a). [Nome do Dir. de Ligas]",
+        registro: "CRM-PE 00000 · RQE 00000",
+        bio: "Integração entre acadêmicos de medicina, ligas acadêmicas de Pernambuco e programas de residência."
+      }
+    ];
+
+    const grid = document.getElementById('diretoria-grid');
+    diretoriaData.forEach(membro => {
+      const borderTop = membro.destaque ? 'border-t-4 border-t-spcm-gold' : 'border-t-4 border-t-spcm-navy';
+      grid.innerHTML += `
+        <article class="bg-white rounded-xl border border-slate-200 ${borderTop} p-6 shadow-xs hover:shadow-md transition flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-spcm-ice text-spcm-navy">
+                ${membro.cargo}
+              </span>
+              <div class="w-10 h-10 rounded-full bg-spcm-navy text-white font-slab font-bold text-xs flex items-center justify-center shrink-0">
+                ${membro.iniciais}
+              </div>
+            </div>
+            <div>
+              <h3 class="font-bold text-base text-spcm-navy leading-snug">${membro.nome}</h3>
+              <p class="text-xs font-semibold text-spcm-green mt-0.5">${membro.registro}</p>
+            </div>
+            <p class="font-serif text-xs sm:text-sm text-slate-600 leading-relaxed">
+              ${membro.bio}
+            </p>
+          </div>
+        </article>
+      `;
+    });
+
+    lucide.createIcons();
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

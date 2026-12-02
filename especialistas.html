@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diretório de Especialistas (RQE) | SPCM - Sociedade Pernambucana de Clínica Médica</title>
+  <meta name="description" content="Consulte médicos clínicos associados à SPCM com Registro de Qualificação de Especialista (RQE) em Clínica Médica em Pernambuco." />
+
+  <!-- Google Fonts: Montserrat, Roboto Slab e Source Serif 4 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Roboto+Slab:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Configuração Oficial SPCM -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            spcm: {
+              navy: '#162B66',
+              navyDark: '#0E1D47',
+              green: '#008735',
+              greenHover: '#006E2B',
+              gold: '#EAB308',
+              red: '#DC2626',
+              ice: '#F4F6FA',
+              slate: '#1E293B',
+            }
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+            slab: ['"Roboto Slab"', 'serif'],
+            serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .filete-tricolor {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to bottom,
+        #ED1C24 0%, #ED1C24 33.33%,
+        #FFF200 33.33%, #FFF200 66.66%,
+        #009B3A 66.66%, #009B3A 100%
+      );
+    }
+    .bg-medical-pattern {
+      background-color: #162B66;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-spcm-ice text-spcm-slate antialiased selection:bg-spcm-navy selection:text-white">
+
+  <!-- Barra Superior Institucional -->
+  <div class="bg-spcm-navyDark text-white/90 text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-spcm-gold"></span>
+        <span>Regional Oficial da <strong>Sociedade Brasileira de Clínica Médica (SBCM)</strong> · Pernambuco</span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="especialistas.html" class="text-spcm-gold font-semibold">Validar RQE</a>
+        <a href="index.html#ligas" class="hover:text-spcm-gold transition">Ligas Acadêmicas</a>
+        <a href="index.html#contato" class="hover:text-spcm-gold transition">Imprensa & Contato</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho Principal -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="index.html" class="flex items-center gap-3 group">
+          <img 
+            src="./logo-spcm.png" 
+            alt="SPCM - Sociedade Pernambucana de Clínica Médica" 
+            class="h-14 w-auto object-contain"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+          />
+          <div id="logo-fallback" class="hidden flex items-center gap-3">
+            <div class="w-11 h-11 rounded-lg bg-spcm-navy flex flex-col items-center justify-center text-white relative overflow-hidden shadow-sm">
+              <span class="text-spcm-gold text-xs leading-none mb-0.5">★</span>
+              <span class="font-slab font-bold text-xs tracking-tight">SPCM</span>
+              <div class="filete-tricolor absolute bottom-0 left-0"></div>
+            </div>
+            <div>
+              <span class="block font-slab font-bold text-xl text-spcm-navy leading-none tracking-tight">SPCM</span>
+              <span class="block text-[10px] font-bold text-spcm-navy/80 uppercase tracking-wider mt-0.5">Sociedade Pernambucana<br>de Clínica Médica</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Menu Desktop (Especialistas ativo) -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-spcm-navy">
+          <a href="index.html" class="hover:text-spcm-green transition">Início</a>
+          <a href="diretoria.html" class="hover:text-spcm-green transition">Diretoria</a>
+          <a href="index.html#publicacoes" class="hover:text-spcm-green transition">Publicações</a>
+          <a href="index.html#eventos" class="hover:text-spcm-green transition">Eventos</a>
+          <a href="especialistas.html" class="text-spcm-green font-bold border-b-2 border-spcm-green pb-1">Especialistas</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a 
+            href="index.html#seja-socio"
+            class="bg-spcm-green hover:bg-spcm-greenHover text-white font-bold text-sm px-5 py-2.5 rounded-lg shadow-sm transition flex items-center gap-2"
+          >
+            <i data-lucide="user-plus" class="w-4 h-4"></i>
+            <span>Seja Sócio</span>
+          </a>
+
+          <button 
+            id="mobile-menu-btn"
+            aria-label="Abrir menu"
+            class="lg:hidden p-2 rounded-lg text-spcm-navy hover:bg-spcm-ice transition"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 text-sm font-semibold text-spcm-navy">
+      <a href="index.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Início</a>
+      <a href="diretoria.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Diretoria e Governança</a>
+      <a href="index.html#publicacoes" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Publicações</a>
+      <a href="index.html#eventos" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Agenda Científica e Eventos</a>
+      <a href="especialistas.html" class="block py-2 px-3 rounded-lg bg-spcm-ice text-spcm-green font-bold">Diretório de Especialistas</a>
+    </div>
+
+    <div class="filete-tricolor"></div>
+  </header>
+
+  <!-- Cabeçalho Interno da Página -->
+  <section class="bg-medical-pattern text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-16">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-white/70 mb-4 font-medium">
+        <a href="index.html" class="hover:text-white transition">Início</a>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        <span class="text-spcm-gold font-semibold">Diretório Estadual de Especialistas</span>
+      </nav>
+
+      <div class="max-w-3xl space-y-4">
+        <span class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-3 py-1 rounded-full text-xs font-bold tracking-wider text-spcm-gold uppercase">
+          <i data-lucide="badge-check" class="w-4 h-4"></i>
+          <span>Utilidade Pública · Titulação Comprovada (RQE)</span>
+        </span>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+          Diretório de Especialistas em Clínica Médica
+        </h1>
+        <p class="font-serif text-base sm:text-lg text-white/90 leading-relaxed">
+          Relação pública dos médicos associados adimplentes à Sociedade Pernambucana de Clínica Médica (SPCM / SBCM) portadores de Registro de Qualificação de Especialista (RQE) ativo junto ao CREMEPE.
+        </p>
+      </div>
+    </div>
+    <div class="filete-tricolor"></div>
+  </section>
+
+  <!-- BARRA DE PESQUISA E FILTROS -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-7 relative z-10">
+    <div class="bg-white rounded-2xl shadow-lg border border-slate-200 p-5 sm:p-6">
+      <div class="grid md:grid-cols-12 gap-4">
+        
+        <!-- Busca por Nome, CRM ou RQE -->
+        <div class="md:col-span-5">
+          <label for="search-input" class="block text-xs font-bold text-spcm-navy uppercase tracking-wider mb-1.5">
+            Buscar por Nome, CRM ou RQE
+          </label>
+          <div class="relative">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3"></i>
+            <input 
+              type="text" 
+              id="search-input" 
+              placeholder="Ex: Recife, CRM 00000 ou nome..."
+              class="w-full pl-10 pr-4 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-spcm-navy"
+            />
+          </div>
+        </div>
+
+        <!-- Filtro por Município / Região -->
+        <div class="md:col-span-4">
+          <label for="filter-city" class="block text-xs font-bold text-spcm-navy uppercase tracking-wider mb-1.5">
+            Município / Macrorregião
+          </label>
+          <select id="filter-city" class="w-full py-2.5 px-3.5 text-sm border border-slate-300 rounded-lg text-spcm-navy font-medium bg-white focus:outline-none focus:border-spcm-navy">
+            <option value="all">Todas as cidades de Pernambuco</option>
+            <option value="Recife">Recife e Região Metropolitana</option>
+            <option value="Caruaru">Caruaru e Agreste</option>
+            <option value="Petrolina">Petrolina e Vale do São Francisco</option>
+            <option value="Garanhuns">Garanhuns e Meridional</option>
+          </select>
+        </div>
+
+        <!-- Filtro por Área de Atuação -->
+        <div class="md:col-span-3">
+          <label for="filter-area" class="block text-xs font-bold text-spcm-navy uppercase tracking-wider mb-1.5">
+            Área de Atuação
+          </label>
+          <select id="filter-area" class="w-full py-2.5 px-3.5 text-sm border border-slate-300 rounded-lg text-spcm-navy font-medium bg-white focus:outline-none focus:border-spcm-navy">
+            <option value="all">Todas as áreas</option>
+            <option value="Ambulatório">Clínica Médica Ambulatorial</option>
+            <option value="Hospitalar">Medicina Hospitalar</option>
+            <option value="Paliativos">Cuidados Paliativos</option>
+            <option value="Preceptoria">Ensino e Preceptoria</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="mt-4 pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-600">
+        <p id="results-count" class="font-semibold text-spcm-navy">Carregando especialistas...</p>
+        <button onclick="resetFilters()" class="text-spcm-green hover:underline font-bold self-start sm:self-auto cursor-pointer">
+          Limpar filtros
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTA DE ESPECIALISTAS -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Grade preenchida pelo JavaScript -->
+      <div id="specialists-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- Mensagem quando nenhum resultado corresponder -->
+      <div id="empty-state" class="hidden bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-3">
+        <i data-lucide="search-x" class="w-10 h-10 text-slate-400 mx-auto"></i>
+        <h3 class="font-bold text-lg text-spcm-navy">Nenhum especialista encontrado com esses critérios</h3>
+        <p class="text-sm text-slate-600 max-w-md mx-auto">
+          Tente buscar por outro município ou limpar os filtros aplicados para visualizar todos os médicos cadastrados.
+        </p>
+        <button onclick="resetFilters()" class="bg-spcm-navy text-white text-xs font-bold px-5 py-2.5 rounded-lg cursor-pointer">
+          Mostrar Todos
+        </button>
+      </div>
+
+      <!-- Banner de Atualização Cadastral para Sócios -->
+      <div class="mt-12 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <div class="inline-flex items-center gap-2 text-xs font-bold text-spcm-green uppercase tracking-wider">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span>Atualização de Cadastro</span>
+          </div>
+          <h3 class="text-xl font-extrabold text-spcm-navy">
+            É sócio titular da SPCM com RQE e deseja incluir ou atualizar seus dados?
+          </h3>
+          <p class="font-serif text-sm text-slate-600 leading-relaxed">
+            A inclusão no diretório estadual é gratuita para médicos associados adimplentes com Registro de Qualificação de Especialista em Clínica Médica ativo no CREMEPE.
+          </p>
+        </div>
+        <div class="shrink-0">
+          <a 
+            href="mailto:spcm.oficial@gmail.com?subject=Inclusao%20no%20Diretorio%20de%20Especialistas%20SPCM" 
+            class="inline-flex items-center justify-center gap-2 bg-spcm-green hover:bg-spcm-greenHover text-white font-bold text-sm px-6 py-3.5 rounded-xl transition shadow-xs"
+          >
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            <span>Solicitar Inclusão / Atualização</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Rodapé Institucional -->
+  <footer class="bg-spcm-navyDark text-white/85">
+    <div class="filete-tricolor"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-white/10">
+        <div>
+          <span class="font-slab font-bold text-xl text-white tracking-tight">SPCM</span>
+          <p class="font-serif text-sm text-white/75 mt-1">
+            Sociedade Pernambucana de Clínica Médica · Regional Oficial SBCM.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-sm font-medium text-white/80">
+          <a href="index.html" class="hover:text-spcm-gold transition">Início</a>
+          <a href="diretoria.html" class="hover:text-spcm-gold transition">Diretoria</a>
+          <a href="especialistas.html" class="hover:text-spcm-gold transition">Especialistas</a>
+          <a href="index.html#publicacoes" class="hover:text-spcm-gold transition">Publicações</a>
+          <a href="index.html#contato" class="hover:text-spcm-gold transition">Contato</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/60">
+        <p>© 2026 Sociedade Pernambucana de Clínica Médica (SPCM). Todos os direitos reservados.</p>
+        <p>Dados publicados em conformidade com as normas de publicidade médica do CFM.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LISTA EDITÁVEL DE ESPECIALISTAS (Basta adicionar ou editar os blocos abaixo) -->
+  <script>
+    const especialistasData = [
+      {
+        nome: "Dr(a). [Nome do Especialista 01]",
+        crm: "CRM-PE 00001",
+        rqe: "RQE 00001",
+        cidade: "Recife",
+        local: "Recife · Boa Viagem / Ilha do Leite",
+        areas: ["Ambulatório", "Hospitalar"],
+        tagsTexto: "Clínica Médica · Medicina Hospitalar",
+        contato: "Atendimento ambulatorial e hospitalar"
+      },
+      {
+        nome: "Dr(a). [Nome do Especialista 02]",
+        crm: "CRM-PE 00002",
+        rqe: "RQE 00002",
+        cidade: "Recife",
+        local: "Recife · Espinheiro / Derby",
+        areas: ["Ambulatório", "Paliativos"],
+        tagsTexto: "Clínica Médica · Cuidados Paliativos",
+        contato: "Consultório e acompanhamento hospitalar"
+      },
+      {
+        nome: "Dr(a). [Nome do Especialista 03]",
+        crm: "CRM-PE 00003",
+        rqe: "RQE 00003",
+        cidade: "Caruaru",
+        local: "Caruaru · Agreste Pernambucano",
+        areas: ["Ambulatório", "Preceptoria"],
+        tagsTexto: "Clínica Médica · Preceptoria",
+        contato: "Atendimento ambulatorial em Caruaru"
+      },
+      {
+        nome: "Dr(a). [Nome do Especialista 04]",
+        crm: "CRM-PE 00004",
+        rqe: "RQE 00004",
+        cidade: "Petrolina",
+        local: "Petrolina · Vale do São Francisco",
+        areas: ["Hospitalar", "Preceptoria"],
+        tagsTexto: "Medicina Hospitalar · Clínica Médica",
+        contato: "Atuação hospitalar e ambulatorial"
+      },
+      {
+        nome: "Dr(a). [Nome do Especialista 05]",
+        crm: "CRM-PE 00005",
+        rqe: "RQE 00005",
+        cidade: "Recife",
+        local: "Recife · Pina / Zona Sul",
+        areas: ["Ambulatório", "Hospitalar", "Paliativos"],
+        tagsTexto: "Clínica Médica · Medicina Interna",
+        contato: "Atendimento clínico integral"
+      },
+      {
+        nome: "Dr(a). [Nome do Especialista 06]",
+        crm: "CRM-PE 00006",
+        rqe: "RQE 00006",
+        cidade: "Garanhuns",
+        local: "Garanhuns · Agreste Meridional",
+        areas: ["Ambulatório"],
+        tagsTexto: "Clínica Médica Ambulatorial",
+        contato: "Consultório em Garanhuns"
+      }
+    ];
+
+    const grid = document.getElementById('specialists-grid');
+    const emptyState = document.getElementById('empty-state');
+    const resultsCount = document.getElementById('results-count');
+    const searchInput = document.getElementById('search-input');
+    const filterCity = document.getElementById('filter-city');
+    const filterArea = document.getElementById('filter-area');
+
+    function renderSpecialists() {
+      const term = searchInput.value.toLowerCase().trim();
+      const city = filterCity.value;
+      const area = filterArea.value;
+
+      const filtered = especialistasData.filter(item => {
+        const matchesTerm =
+          item.nome.toLowerCase().includes(term) ||
+          item.crm.toLowerCase().includes(term) ||
+          item.rqe.toLowerCase().includes(term) ||
+          item.local.toLowerCase().includes(term);
+
+        const matchesCity = city === 'all' || item.cidade === city;
+        const matchesArea = area === 'all' || item.areas.includes(area);
+
+        return matchesTerm && matchesCity && matchesArea;
+      });
+
+      grid.innerHTML = '';
+
+      if (filtered.length === 0) {
+        emptyState.classList.remove('hidden');
+        resultsCount.textContent = '0 especialistas encontrados';
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      resultsCount.textContent = `Exibindo ${filtered.length} especialista${filtered.length > 1 ? 's' : ''} titular${filtered.length > 1 ? 'es' : ''}`;
+
+      filtered.forEach(med => {
+        grid.innerHTML += `
+          <article class="bg-white rounded-xl border border-slate-200 p-6 shadow-xs hover:border-spcm-navy/40 transition flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 bg-spcm-gold/20 text-spcm-navy text-xs font-bold px-2.5 py-1 rounded">
+                  <i data-lucide="award" class="w-3.5 h-3.5 text-spcm-navy"></i>
+                  <span>${med.rqe}</span>
+                </span>
+                <span class="text-xs font-semibold text-slate-500">${med.crm}</span>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-lg text-spcm-navy leading-snug">${med.nome}</h3>
+                <p class="text-xs font-semibold text-spcm-green mt-1">${med.tagsTexto}</p>
+              </div>
+
+              <div class="pt-2 space-y-1.5 text-xs text-slate-600 border-t border-slate-100">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-spcm-navy shrink-0"></i>
+                  <span>${med.local}</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="building-2" class="w-3.5 h-3.5 text-spcm-navy shrink-0"></i>
+                  <span>${med.contato}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2 flex items-center justify-between text-[11px] font-semibold text-slate-500">
+              <span>Sócio(a) Titular SPCM / SBCM</span>
+              <span class="text-spcm-green">● Ativo</span>
+            </div>
+          </article>
+        `;
+      });
+
+      lucide.createIcons();
+    }
+
+    function resetFilters() {
+      searchInput.value = '';
+      filterCity.value = 'all';
+      filterArea.value = 'all';
+      renderSpecialists();
+    }
+
+    searchInput.addEventListener('input', renderSpecialists);
+    filterCity.addEventListener('change', renderSpecialists);
+    filterArea.addEventListener('change', renderSpecialists);
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    // Renderização inicial
+    renderSpecialists();
+  </script>
+</body>
+</html>
