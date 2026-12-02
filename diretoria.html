@@ -1,67 +1,73 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diretoria e Governança | SPCM - Sociedade Pernambucana de Clínica Médica</title>
-  <meta name="description" content="Conheça a Diretoria Executiva, Comissões Científicas e documentos institucionais da Sociedade Pernambucana de Clínica Médica (SPCM / SBCM-PE)." />
+<!-- Cabeçalho Principal -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="index.html" class="flex items-center gap-3 group">
+          <img 
+            src="./logo-spcm.png" 
+            alt="SPCM - Sociedade Pernambucana de Clínica Médica" 
+            class="h-14 w-auto object-contain"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+          />
+          <div id="logo-fallback" class="hidden flex items-center gap-3">
+            <div class="w-11 h-11 rounded-lg bg-spcm-navy flex flex-col items-center justify-center text-white relative overflow-hidden shadow-sm">
+              <span class="text-spcm-gold text-xs leading-none mb-0.5">★</span>
+              <span class="font-slab font-bold text-xs tracking-tight">SPCM</span>
+              <div class="filete-tricolor absolute bottom-0 left-0"></div>
+            </div>
+            <div>
+              <span class="block font-slab font-bold text-xl text-spcm-navy leading-none tracking-tight">SPCM</span>
+              <span class="block text-[10px] font-bold text-spcm-navy/80 uppercase tracking-wider mt-0.5">Sociedade Pernambucana<br>de Clínica Médica</span>
+            </div>
+          </div>
+        </a>
 
-  <!-- Google Fonts: Montserrat, Roboto Slab e Source Serif 4 -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Roboto+Slab:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+        <!-- Menu Desktop Unificado (Diretoria ativa) -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-spcm-navy">
+          <a href="index.html" class="hover:text-spcm-green transition">Início</a>
+          <a href="diretoria.html" class="text-spcm-green font-bold border-b-2 border-spcm-green pb-1">Diretoria</a>
+          <a href="index.html#publicacoes" class="hover:text-spcm-green transition">Publicações</a>
+          <a href="index.html#eventos" class="hover:text-spcm-green transition">Eventos</a>
+          <a href="especialistas.html" class="hover:text-spcm-green transition">Especialistas</a>
+          <a href="index.html#ligas" class="hover:text-spcm-green transition">Ligas</a>
+        </nav>
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+        <div class="flex items-center gap-3">
+          <a 
+            href="index.html#seja-socio"
+            class="bg-spcm-green hover:bg-spcm-greenHover text-white font-bold text-sm px-5 py-2.5 rounded-lg shadow-sm transition flex items-center gap-2"
+          >
+            <i data-lucide="user-plus" class="w-4 h-4"></i>
+            <span>Seja Sócio</span>
+          </a>
 
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+          <button 
+            id="mobile-menu-btn"
+            aria-label="Abrir menu"
+            class="lg:hidden p-2 rounded-lg text-spcm-navy hover:bg-spcm-ice transition"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
 
-  <!-- Configuração Oficial SPCM -->
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            spcm: {
-              navy: '#162B66',
-              navyDark: '#0E1D47',
-              green: '#008735',
-              greenHover: '#006E2B',
-              gold: '#EAB308',
-              red: '#DC2626',
-              ice: '#F4F6FA',
-              slate: '#1E293B',
-            }
-          },
-          fontFamily: {
-            sans: ['Montserrat', 'sans-serif'],
-            slab: ['"Roboto Slab"', 'serif'],
-            serif: ['"Source Serif 4"', 'Georgia', 'serif'],
-          }
-        }
-      }
-    }
-  </script>
+    <!-- Menu Mobile Unificado -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 text-sm font-semibold text-spcm-navy">
+      <a href="index.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Início</a>
+      <a href="diretoria.html" class="block py-2 px-3 rounded-lg bg-spcm-ice text-spcm-green font-bold">Diretoria</a>
+      <a href="index.html#publicacoes" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Publicações</a>
+      <a href="index.html#eventos" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Eventos</a>
+      <a href="especialistas.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Especialistas</a>
+      <a href="index.html#ligas" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Ligas</a>
+    </div>
 
-  <style>
-    .filete-tricolor {
-      height: 4px;
-      width: 100%;
-      background: linear-gradient(
-        to bottom,
-        #ED1C24 0%, #ED1C24 33.33%,
-        #FFF200 33.33%, #FFF200 66.66%,
-        #009B3A 66.66%, #009B3A 100%
-      );
-    }
-    .bg-medical-pattern {
-      background-color: #162B66;
-      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
-      background-size: 24px 24px;
-    }
-  </style>
-</head>
+    <div class="filete-tricolor"></div>
+  </header>
 <body class="bg-white text-spcm-slate antialiased selection:bg-spcm-navy selection:text-white">
 
   <!-- Barra Superior Institucional -->
