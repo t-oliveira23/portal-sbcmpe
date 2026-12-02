@@ -1,85 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diretório de Especialistas (RQE) | SPCM - Sociedade Pernambucana de Clínica Médica</title>
-  <meta name="description" content="Consulte médicos clínicos associados à SPCM com Registro de Qualificação de Especialista (RQE) em Clínica Médica em Pernambuco." />
-
-  <!-- Google Fonts: Montserrat, Roboto Slab e Source Serif 4 -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Roboto+Slab:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <!-- Configuração Oficial SPCM -->
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            spcm: {
-              navy: '#162B66',
-              navyDark: '#0E1D47',
-              green: '#008735',
-              greenHover: '#006E2B',
-              gold: '#EAB308',
-              red: '#DC2626',
-              ice: '#F4F6FA',
-              slate: '#1E293B',
-            }
-          },
-          fontFamily: {
-            sans: ['Montserrat', 'sans-serif'],
-            slab: ['"Roboto Slab"', 'serif'],
-            serif: ['"Source Serif 4"', 'Georgia', 'serif'],
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    .filete-tricolor {
-      height: 4px;
-      width: 100%;
-      background: linear-gradient(
-        to bottom,
-        #ED1C24 0%, #ED1C24 33.33%,
-        #FFF200 33.33%, #FFF200 66.66%,
-        #009B3A 66.66%, #009B3A 100%
-      );
-    }
-    .bg-medical-pattern {
-      background-color: #162B66;
-      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
-      background-size: 24px 24px;
-    }
-  </style>
-</head>
-<body class="bg-spcm-ice text-spcm-slate antialiased selection:bg-spcm-navy selection:text-white">
-
-  <!-- Barra Superior Institucional -->
-  <div class="bg-spcm-navyDark text-white/90 text-xs py-2 border-b border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
-      <div class="flex items-center gap-2">
-        <span class="inline-block w-2 h-2 rounded-full bg-spcm-gold"></span>
-        <span>Regional Oficial da <strong>Sociedade Brasileira de Clínica Médica (SBCM)</strong> · Pernambuco</span>
-      </div>
-      <div class="flex items-center gap-5 font-medium">
-        <a href="especialistas.html" class="text-spcm-gold font-semibold">Validar RQE</a>
-        <a href="index.html#ligas" class="hover:text-spcm-gold transition">Ligas Acadêmicas</a>
-        <a href="index.html#contato" class="hover:text-spcm-gold transition">Imprensa & Contato</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Cabeçalho Principal -->
+<!-- Cabeçalho Principal -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-20">
@@ -104,13 +26,14 @@
           </div>
         </a>
 
-        <!-- Menu Desktop (Especialistas ativo) -->
-        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-spcm-navy">
+        <!-- Menu Desktop Unificado (Especialistas ativo) -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-spcm-navy">
           <a href="index.html" class="hover:text-spcm-green transition">Início</a>
           <a href="diretoria.html" class="hover:text-spcm-green transition">Diretoria</a>
           <a href="index.html#publicacoes" class="hover:text-spcm-green transition">Publicações</a>
           <a href="index.html#eventos" class="hover:text-spcm-green transition">Eventos</a>
           <a href="especialistas.html" class="text-spcm-green font-bold border-b-2 border-spcm-green pb-1">Especialistas</a>
+          <a href="index.html#ligas" class="hover:text-spcm-green transition">Ligas</a>
         </nav>
 
         <div class="flex items-center gap-3">
@@ -133,13 +56,14 @@
       </div>
     </div>
 
-    <!-- Menu Mobile -->
+    <!-- Menu Mobile Unificado -->
     <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 text-sm font-semibold text-spcm-navy">
       <a href="index.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Início</a>
-      <a href="diretoria.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Diretoria e Governança</a>
+      <a href="diretoria.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Diretoria</a>
       <a href="index.html#publicacoes" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Publicações</a>
-      <a href="index.html#eventos" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Agenda Científica e Eventos</a>
-      <a href="especialistas.html" class="block py-2 px-3 rounded-lg bg-spcm-ice text-spcm-green font-bold">Diretório de Especialistas</a>
+      <a href="index.html#eventos" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Eventos</a>
+      <a href="especialistas.html" class="block py-2 px-3 rounded-lg bg-spcm-ice text-spcm-green font-bold">Especialistas</a>
+      <a href="index.html#ligas" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Ligas</a>
     </div>
 
     <div class="filete-tricolor"></div>
