@@ -65,13 +65,32 @@
     }
   </style>
 </head>
-<!-- Cabeçalho Principal (Fundo Branco para recorte limpo da Logo) -->
+<body class="bg-white text-spcm-slate antialiased selection:bg-spcm-navy selection:text-white">
+
+  <!-- Barra Superior Institucional -->
+  <div class="bg-spcm-navyDark text-white/90 text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-spcm-gold"></span>
+        <span>Regional Oficial da <strong>Sociedade Brasileira de Clínica Médica (SBCM)</strong> · Pernambuco</span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="especialistas.html" class="hover:text-spcm-gold transition">Validar RQE</a>
+        <a href="index.html#ligas" class="hover:text-spcm-gold transition">Ligas Acadêmicas</a>
+        <a href="index.html#contato" class="hover:text-spcm-gold transition">Imprensa & Contato</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       CABEÇALHO PADRÃO SPCM (Replicar este bloco idêntico em todas subpáginas)
+       ===================================================================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-20">
         
         <!-- Logo Oficial + Fallback Tipográfico Inteligente -->
-        <a href="index.html" class="flex items-center gap-3 group">
+        <a href="index.html" class="flex items-center gap-3 group shrink-0">
           <img 
             src="./logo-spcm.png" 
             alt="SPCM - Sociedade Pernambucana de Clínica Médica" 
@@ -91,14 +110,64 @@
           </div>
         </a>
 
-        <!-- Menu Desktop Unificado -->
-        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-spcm-navy">
-          <a href="index.html" class="text-spcm-green font-bold border-b-2 border-spcm-green pb-1">Início</a>
-          <a href="diretoria.html" class="hover:text-spcm-green transition">Diretoria</a>
-          <a href="#publicacoes" class="hover:text-spcm-green transition">Publicações</a>
-          <a href="#eventos" class="hover:text-spcm-green transition">Eventos</a>
+        <!-- Menu Desktop com Submenus Suspensos (Hover) -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-spcm-navy" aria-label="Menu principal">
+          
+          <!-- Dropdown 1: A Sociedade -->
+          <div class="relative group py-6">
+            <button type="button" class="inline-flex items-center gap-1.5 hover:text-spcm-green transition cursor-pointer">
+              <span>A Sociedade</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-spcm-navy/70 group-hover:text-spcm-green group-hover:rotate-180 transition-transform duration-200"></i>
+            </button>
+            <!-- Janela Flutuante -->
+            <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-150 absolute left-0 top-full w-64 bg-white rounded-xl shadow-xl border border-slate-200/90 overflow-hidden z-50">
+              <div class="filete-tricolor"></div>
+              <div class="p-2 space-y-0.5">
+                <a href="index.html#historia" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="landmark" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>História da SPCM</span>
+                </a>
+                <a href="diretoria.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="users" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>Diretoria</span>
+                </a>
+                <a href="index.html#importancia" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="stethoscope" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>A importância da Clínica Médica</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dropdown 2: Publicações -->
+          <div class="relative group py-6">
+            <button type="button" class="inline-flex items-center gap-1.5 hover:text-spcm-green transition cursor-pointer">
+              <span>Publicações</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-spcm-navy/70 group-hover:text-spcm-green group-hover:rotate-180 transition-transform duration-200"></i>
+            </button>
+            <!-- Janela Flutuante -->
+            <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-150 absolute left-0 top-full w-60 bg-white rounded-xl shadow-xl border border-slate-200/90 overflow-hidden z-50">
+              <div class="filete-tricolor"></div>
+              <div class="p-2 space-y-0.5">
+                <a href="index.html#jornal" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="newspaper" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>Jornal da SPCM</span>
+                </a>
+                <a href="index.html#publicacoes" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="book-open-check" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>Artigos e Opiniões</span>
+                </a>
+                <a href="index.html#submissao" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="file-plus-2" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>Submissão de Artigos</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="index.html#eventos" class="hover:text-spcm-green transition">Eventos</a>
           <a href="especialistas.html" class="hover:text-spcm-green transition">Especialistas</a>
-          <a href="#ligas" class="hover:text-spcm-green transition">Ligas</a>
+          <a href="index.html#ligas" class="hover:text-spcm-green transition">Ligas</a>
         </nav>
 
         <!-- Botão de Ação Principal + Botão Mobile -->
@@ -122,14 +191,38 @@
       </div>
     </div>
 
-    <!-- Menu Mobile Unificado -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 text-sm font-semibold text-spcm-navy">
-      <a href="index.html" class="block py-2 px-3 rounded-lg bg-spcm-ice text-spcm-green font-bold">Início</a>
-      <a href="diretoria.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Diretoria</a>
-      <a href="#publicacoes" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Publicações</a>
-      <a href="#eventos" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Eventos</a>
-      <a href="especialistas.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Especialistas</a>
-      <a href="#ligas" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Ligas</a>
+    <!-- Menu Mobile com Submenus Expansíveis -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-1.5 text-sm font-semibold text-spcm-navy">
+      
+      <!-- Submenu Mobile: A Sociedade -->
+      <div>
+        <button type="button" onclick="toggleMobileSubmenu('mob-sub-sociedade', 'mob-icon-sociedade')" class="w-full flex items-center justify-between py-2.5 px-3 rounded-lg hover:bg-spcm-ice text-left">
+          <span>A Sociedade</span>
+          <i id="mob-icon-sociedade" data-lucide="chevron-down" class="w-4 h-4 transition-transform"></i>
+        </button>
+        <div id="mob-sub-sociedade" class="hidden pl-5 pr-2 py-1 space-y-1 text-xs font-medium text-slate-700 border-l-2 border-spcm-green ml-3">
+          <a href="index.html#historia" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">História da SPCM</a>
+          <a href="diretoria.html" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Diretoria</a>
+          <a href="index.html#importancia" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">A importância da Clínica Médica</a>
+        </div>
+      </div>
+
+      <!-- Submenu Mobile: Publicações -->
+      <div>
+        <button type="button" onclick="toggleMobileSubmenu('mob-sub-publicacoes', 'mob-icon-publicacoes')" class="w-full flex items-center justify-between py-2.5 px-3 rounded-lg hover:bg-spcm-ice text-left">
+          <span>Publicações</span>
+          <i id="mob-icon-publicacoes" data-lucide="chevron-down" class="w-4 h-4 transition-transform"></i>
+        </button>
+        <div id="mob-sub-publicacoes" class="hidden pl-5 pr-2 py-1 space-y-1 text-xs font-medium text-slate-700 border-l-2 border-spcm-green ml-3">
+          <a href="index.html#jornal" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Jornal da SPCM</a>
+          <a href="index.html#publicacoes" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Artigos e Opiniões</a>
+          <a href="index.html#submissao" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Submissão de Artigos</a>
+        </div>
+      </div>
+
+      <a href="index.html#eventos" class="block py-2.5 px-3 rounded-lg hover:bg-spcm-ice">Eventos</a>
+      <a href="especialistas.html" class="block py-2.5 px-3 rounded-lg hover:bg-spcm-ice">Especialistas</a>
+      <a href="index.html#ligas" class="block py-2.5 px-3 rounded-lg hover:bg-spcm-ice">Ligas</a>
     </div>
 
     <!-- Filete Tricolor da Identidade Visual -->
@@ -244,13 +337,13 @@
     </div>
   </section>
 
-  <!-- QUEM SOMOS / INSTITUCIONAL -->
-  <section id="institucional" class="py-16 md:py-24 bg-white">
+  <!-- QUEM SOMOS / HISTÓRIA & IMPORTÂNCIA DA CLÍNICA MÉDICA -->
+  <section id="historia" class="py-16 md:py-24 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-start">
         
         <div class="lg:col-span-6 space-y-5">
-          <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Institucional</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">A Sociedade · História & Missão</span>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy leading-tight">
             Fortalecendo o raciocínio clínico e a medicina centrada na pessoa
           </h2>
@@ -258,8 +351,8 @@
             <p>
               A <strong>Sociedade Pernambucana de Clínica Médica (SPCM)</strong>, regional oficial da Sociedade Brasileira de Clínica Médica (SBCM), reúne médicos clínicos, preceptores, residentes e acadêmicos comprometidos com a medicina baseada em evidências e a valorização da especialidade em todo o estado.
             </p>
-            <p>
-              Atuamos na linha de frente da atualização científica, na integração entre ligas acadêmicas e programas de residência médica, e na promoção de uma prática clínica resolutiva, ética e centrada na pessoa.
+            <p id="importancia">
+              <strong>A importância da Clínica Médica:</strong> Em um cenário de hiperfragmentação do cuidado e excesso de exames complementares, o médico clínico é o especialista preparado para integrar diagnósticos complexos, coordenar condutas em pacientes multimórbidos e praticar uma medicina resolutiva, ética e centrada na pessoa.
             </p>
           </div>
           <div class="pt-3 flex flex-wrap gap-3">
@@ -267,7 +360,7 @@
               <i data-lucide="users" class="w-4 h-4 text-spcm-green"></i>
               <span>Conhecer a Diretoria</span>
             </a>
-            <a href="#contato" class="inline-flex items-center gap-2 text-sm font-bold text-spcm-navy bg-spcm-ice hover:bg-slate-200/70 px-4 py-2.5 rounded-lg transition">
+            <a href="diretoria.html#transparencia" class="inline-flex items-center gap-2 text-sm font-bold text-spcm-navy bg-spcm-ice hover:bg-slate-200/70 px-4 py-2.5 rounded-lg transition">
               <i data-lucide="file-check" class="w-4 h-4 text-spcm-green"></i>
               <span>Estatuto e Transparência</span>
             </a>
@@ -324,9 +417,9 @@
   <section id="publicacoes" class="py-16 md:py-24 bg-spcm-ice border-y border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+      <div id="jornal" class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Produção Científica & Editorial</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Jornal da SPCM · Artigos & Opiniões</span>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">
             Ciência, Evidência e Opinião
           </h2>
@@ -344,7 +437,7 @@
             Crítica de Estudo
           </button>
           <button data-filter="noticia" class="filter-btn bg-white text-spcm-navy hover:bg-slate-100 border border-slate-200 text-xs font-bold px-4 py-2 rounded-lg transition cursor-pointer">
-            Notícia SPCM
+            Jornal da SPCM
           </button>
           <button data-filter="nota" class="filter-btn bg-white text-spcm-navy hover:bg-slate-100 border border-slate-200 text-xs font-bold px-4 py-2 rounded-lg transition cursor-pointer">
             Nota Técnica
@@ -401,11 +494,11 @@
           </div>
         </article>
 
-        <!-- Artigo 3: Notícia SPCM -->
+        <!-- Artigo 3: Jornal da SPCM -->
         <article data-category="noticia" class="article-card bg-white rounded-xl border border-slate-200/90 shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
           <div class="p-6 space-y-4">
             <div class="flex items-center justify-between text-xs">
-              <span class="bg-spcm-green/15 text-spcm-green font-bold px-2.5 py-1 rounded">Notícia SPCM</span>
+              <span class="bg-spcm-green/15 text-spcm-green font-bold px-2.5 py-1 rounded">Jornal da SPCM</span>
               <span class="text-slate-500">3 min de leitura</span>
             </div>
             <h3 class="font-bold text-lg text-spcm-navy leading-snug">
@@ -417,14 +510,28 @@
           </div>
           <div class="px-6 py-4 bg-slate-50/80 border-t border-slate-100 flex items-center justify-between">
             <span class="text-xs font-medium text-slate-500">Secretaria SPCM</span>
-            <button onclick="openArticlePreview('Integração estadual com Residências e Ligas de Pernambuco', 'Notícia SPCM', 'A Sociedade Pernambucana de Clínica Médica abre o ciclo anual de integração acadêmica, conectando preceptores dos principais serviços hospitalares do Recife e do interior aos residentes e estudantes de medicina...')" class="text-xs font-bold text-spcm-green hover:underline flex items-center gap-1 cursor-pointer">
-              <span>Ler notícia</span>
+            <button onclick="openArticlePreview('Integração estadual com Residências e Ligas de Pernambuco', 'Jornal da SPCM', 'A Sociedade Pernambucana de Clínica Médica abre o ciclo anual de integração acadêmica, conectando preceptores dos principais serviços hospitalares do Recife e do interior aos residentes e estudantes de medicina...')" class="text-xs font-bold text-spcm-green hover:underline flex items-center gap-1 cursor-pointer">
+              <span>Ler matéria</span>
               <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
             </button>
           </div>
         </article>
 
       </div>
+
+      <!-- Faixa de Submissão de Artigos -->
+      <div id="submissao" class="mt-10 bg-white rounded-xl border border-slate-200 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-spcm-navy">Contribuição Científica</span>
+          <h3 class="font-bold text-base text-spcm-navy">Deseja submeter uma revisão crítica, relato de caso ou artigo de opinião?</h3>
+          <p class="text-xs sm:text-sm text-slate-600">Médicos associados, preceptores e residentes de Pernambuco podem enviar manuscritos para avaliação da Comissão Científica.</p>
+        </div>
+        <a href="mailto:spcm.oficial@gmail.com?subject=Submissao%20de%20Artigo%20-%20SPCM" class="shrink-0 inline-flex items-center justify-center gap-2 bg-spcm-navy hover:bg-spcm-navyDark text-white text-xs font-bold px-5 py-3 rounded-lg transition">
+          <i data-lucide="file-plus-2" class="w-4 h-4"></i>
+          <span>Enviar Manuscrito</span>
+        </a>
+      </div>
+
     </div>
   </section>
 
@@ -433,7 +540,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-2xl mb-10">
         <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Calendário Institucional</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Agenda Científica e Eventos</h2>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Congressos e Agenda Científica</h2>
         <p class="font-serif text-slate-600 text-base sm:text-lg mt-2">
           Encontros presenciais e online promovidos ou apoiados pela Sociedade Pernambucana de Clínica Médica.
         </p>
@@ -500,6 +607,12 @@
             <p class="font-serif text-slate-600 text-base leading-relaxed">
               Consulte médicos associados à SPCM com Registro de Qualificação de Especialista (RQE) em Clínica Médica atuantes em Pernambuco.
             </p>
+            <div class="pt-1">
+              <a href="especialistas.html" class="inline-flex items-center gap-1.5 text-sm font-bold text-spcm-green hover:underline">
+                <span>Abrir lista completa de especialistas</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
           </div>
           <div class="lg:col-span-5">
             <div class="bg-spcm-ice p-4 rounded-xl border border-slate-200 space-y-3">
@@ -511,12 +624,12 @@
                   <option value="Petrolina">Petrolina e Vale do São Francisco</option>
                   <option value="Garanhuns">Garanhuns e Meridional</option>
                 </select>
-                <button onclick="simulateDirectorySearch()" class="bg-spcm-navy hover:bg-spcm-navyDark text-white font-bold text-sm px-4 py-2.5 rounded-lg transition shrink-0 cursor-pointer">
+                <a href="especialistas.html" class="bg-spcm-navy hover:bg-spcm-navyDark text-white font-bold text-sm px-4 py-2.5 rounded-lg transition shrink-0 flex items-center">
                   Buscar
-                </button>
+                </a>
               </div>
-              <p id="directory-feedback" class="text-xs text-slate-600">
-                Exibindo médicos titulares adimplentes vinculados à regional SBCM-PE.
+              <p class="text-xs text-slate-600">
+                Consulta pública de médicos titulares adimplentes vinculados à regional SBCM-PE.
               </p>
             </div>
           </div>
@@ -525,7 +638,7 @@
     </div>
   </section>
 
-  <!-- SEÇÃO SEJA UM SÓCIO (Conversão Segmentada) -->
+  <!-- SEÇÃO SEJA UM SÓCIO & LIGAS ACADÊMICAS -->
   <section id="seja-socio" class="py-16 md:py-24 bg-medical-pattern text-white relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
@@ -612,7 +725,9 @@
     </div>
   </section>
 
-  <!-- RODAPÉ INSTITUCIONAL -->
+  <!-- =====================================================================
+       RODAPÉ PADRÃO SPCM (Navegação padronizada conforme solicitado)
+       ===================================================================== -->
   <footer id="contato" class="bg-spcm-navyDark text-white/85">
     <div class="filete-tricolor"></div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -628,14 +743,16 @@
           </p>
         </div>
 
+        <!-- Menu Navegação do Rodapé -->
         <div class="md:col-span-3 space-y-3 text-sm">
           <h4 class="font-bold text-white uppercase tracking-wider text-xs">Navegação</h4>
           <ul class="space-y-2 text-white/75">
-            <li><a href="#institucional" class="hover:text-spcm-gold transition">A Sociedade e Diretoria</a></li>
-            <li><a href="#publicacoes" class="hover:text-spcm-gold transition">Ciência, Evidência e Opinião</a></li>
-            <li><a href="#eventos" class="hover:text-spcm-gold transition">Congresso e Agenda</a></li>
-            <li><a href="especialistas.html" class="hover:text-spcm-gold transition">Diretório de Especialistas</a></li>
-            <li><a href="#seja-socio" class="hover:text-spcm-gold transition">Seja um Sócio</a></li>
+            <li><a href="diretoria.html" class="hover:text-spcm-gold transition">Diretoria</a></li>
+            <li><a href="index.html#publicacoes" class="hover:text-spcm-gold transition">Ciência, Evidência e Opinião</a></li>
+            <li><a href="index.html#eventos" class="hover:text-spcm-gold transition">Congressos e Agenda</a></li>
+            <li><a href="especialistas.html" class="hover:text-spcm-gold transition">Especialistas</a></li>
+            <li><a href="index.html#ligas" class="hover:text-spcm-gold transition">Ligas</a></li>
+            <li><a href="index.html#seja-socio" class="hover:text-spcm-gold transition">Seja Sócio</a></li>
           </ul>
         </div>
 
@@ -740,17 +857,24 @@
 
   <!-- Scripts de Interatividade -->
   <script>
-    // Inicializa ícones Lucide
     lucide.createIcons();
 
-    // Menu Mobile
+    // Menu Mobile Principal
     const mobileBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     mobileBtn.addEventListener('click', () => {
       mobileMenu.classList.toggle('hidden');
     });
 
-    // Filtro de Publicações (Crítica de Estudo, Notícia, Nota Técnica)
+    // Submenus Expansíveis no Mobile
+    function toggleMobileSubmenu(submenuId, iconId) {
+      const submenu = document.getElementById(submenuId);
+      const icon = document.getElementById(iconId);
+      submenu.classList.toggle('hidden');
+      icon.classList.toggle('rotate-180');
+    }
+
+    // Filtro de Publicações (Crítica de Estudo, Jornal, Nota Técnica)
     const filterButtons = document.querySelectorAll('.filter-btn');
     const articleCards = document.querySelectorAll('.article-card');
 
@@ -774,13 +898,6 @@
         });
       });
     });
-
-    // Simulação de Busca no Diretório
-    function simulateDirectorySearch() {
-      const city = document.getElementById('city-search').value;
-      const feedback = document.getElementById('directory-feedback');
-      feedback.innerHTML = `<strong class="text-spcm-navy">Filtro aplicado (${city}):</strong> Base pronta para conectar a lista oficial de sócios adimplentes com RQE.`;
-    }
 
     // Controle dos Modais
     function openArticlePreview(title, category, body) {
