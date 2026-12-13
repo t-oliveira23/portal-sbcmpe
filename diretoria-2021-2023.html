@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Diretoria · Gestão 2021–2023 | SPCM</title>
+  <meta name="description" content="Registro histórico da composição da Diretoria Fundadora da Sociedade Pernambucana de Clínica Médica (SPCM / SBCM-PE) na Gestão 2021–2023." />
+
+  <!-- Google Fonts: Montserrat, Roboto Slab e Source Serif 4 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Roboto+Slab:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Configuração Oficial SPCM -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            spcm: {
+              navy: '#162B66',
+              navyDark: '#0E1D47',
+              green: '#008735',
+              greenHover: '#006E2B',
+              gold: '#EAB308',
+              red: '#DC2626',
+              ice: '#F4F6FA',
+              slate: '#1E293B',
+            }
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+            slab: ['"Roboto Slab"', 'serif'],
+            serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .filete-tricolor {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to bottom,
+        #ED1C24 0%, #ED1C24 33.33%,
+        #FFF200 33.33%, #FFF200 66.66%,
+        #009B3A 66.66%, #009B3A 100%
+      );
+    }
+    .bg-medical-pattern {
+      background-color: #162B66;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-white text-spcm-slate antialiased selection:bg-spcm-navy selection:text-white">
+
+  <!-- Barra Superior Institucional -->
+  <div class="bg-spcm-navyDark text-white/90 text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-spcm-gold"></span>
+        <span>Regional Oficial da <strong>Sociedade Brasileira de Clínica Médica (SBCM)</strong> · Pernambuco</span>
+      </div>
+      <div class="flex items-center gap-5 font-medium">
+        <a href="especialistas.html" class="hover:text-spcm-gold transition">Validar RQE</a>
+        <a href="index.html#ligas" class="hover:text-spcm-gold transition">Ligas Acadêmicas</a>
+        <a href="index.html#contato" class="hover:text-spcm-gold transition">Imprensa & Contato</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       CABEÇALHO PADRÃO SPCM (Idêntico ao index.html)
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="index.html" class="flex items-center gap-3 group shrink-0">
+          <img 
+            src="./logo-spcm.png" 
+            alt="SPCM - Sociedade Pernambucana de Clínica Médica" 
+            class="h-14 w-auto object-contain"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+          />
+          <div id="logo-fallback" class="hidden flex items-center gap-3">
+            <div class="w-11 h-11 rounded-lg bg-spcm-navy flex flex-col items-center justify-center text-white relative overflow-hidden shadow-sm">
+              <span class="text-spcm-gold text-xs leading-none mb-0.5">★</span>
+              <span class="font-slab font-bold text-xs tracking-tight">SPCM</span>
+              <div class="filete-tricolor absolute bottom-0 left-0"></div>
+            </div>
+            <div>
+              <span class="block font-slab font-bold text-xl text-spcm-navy leading-none tracking-tight">SPCM</span>
+              <span class="block text-[10px] font-bold text-spcm-navy/80 uppercase tracking-wider mt-0.5">Sociedade Pernambucana<br>de Clínica Médica</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Menu Desktop -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-spcm-navy" aria-label="Menu principal">
+          <div class="relative group py-6">
+            <button type="button" class="inline-flex items-center gap-1.5 text-spcm-green font-bold transition cursor-pointer">
+              <span>A Sociedade</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-spcm-green group-hover:rotate-180 transition-transform duration-200"></i>
+            </button>
+            <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-150 absolute left-0 top-full w-64 bg-white rounded-xl shadow-xl border border-slate-200/90 overflow-hidden z-50">
+              <div class="filete-tricolor"></div>
+              <div class="p-2 space-y-0.5">
+                <a href="index.html#historia" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="landmark" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>História da SPCM</span>
+                </a>
+                <a href="diretoria.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-bold bg-spcm-ice text-spcm-green transition">
+                  <i data-lucide="users" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>Diretoria</span>
+                </a>
+                <a href="index.html#importancia" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="stethoscope" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>A importância da Clínica Médica</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group py-6">
+            <button type="button" class="inline-flex items-center gap-1.5 hover:text-spcm-green transition cursor-pointer">
+              <span>Publicações</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-spcm-navy/70 group-hover:text-spcm-green group-hover:rotate-180 transition-transform duration-200"></i>
+            </button>
+            <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-150 absolute left-0 top-full w-60 bg-white rounded-xl shadow-xl border border-slate-200/90 overflow-hidden z-50">
+              <div class="filete-tricolor"></div>
+              <div class="p-2 space-y-0.5">
+                <a href="index.html#jornal" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="newspaper" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>Jornal da SPCM</span>
+                </a>
+                <a href="index.html#publicacoes" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="book-open-check" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>Artigos e Opiniões</span>
+                </a>
+                <a href="index.html#submissao" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold text-spcm-navy hover:bg-spcm-ice hover:text-spcm-green transition">
+                  <i data-lucide="file-plus-2" class="w-4 h-4 text-spcm-green shrink-0"></i>
+                  <span>Submissão de Artigos</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="index.html#eventos" class="hover:text-spcm-green transition">Eventos</a>
+          <a href="especialistas.html" class="hover:text-spcm-green transition">Especialistas</a>
+          <a href="index.html#ligas" class="hover:text-spcm-green transition">Ligas</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a 
+            href="index.html#seja-socio"
+            class="bg-spcm-green hover:bg-spcm-greenHover text-white font-bold text-sm px-5 py-2.5 rounded-lg shadow-sm transition flex items-center gap-2"
+          >
+            <i data-lucide="user-plus" class="w-4 h-4"></i>
+            <span>Seja Sócio</span>
+          </a>
+
+          <button 
+            id="mobile-menu-btn"
+            aria-label="Abrir menu"
+            class="lg:hidden p-2 rounded-lg text-spcm-navy hover:bg-spcm-ice transition"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-1.5 text-sm font-semibold text-spcm-navy">
+      <div>
+        <button type="button" onclick="toggleMobileSubmenu('mob-sub-sociedade', 'mob-icon-sociedade')" class="w-full flex items-center justify-between py-2.5 px-3 rounded-lg bg-spcm-ice text-spcm-green font-bold text-left">
+          <span>A Sociedade</span>
+          <i id="mob-icon-sociedade" data-lucide="chevron-down" class="w-4 h-4 rotate-180 transition-transform"></i>
+        </button>
+        <div id="mob-sub-sociedade" class="pl-5 pr-2 py-1 space-y-1 text-xs font-medium text-slate-700 border-l-2 border-spcm-green ml-3">
+          <a href="index.html#historia" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">História da SPCM</a>
+          <a href="diretoria.html" class="block py-2 px-3 rounded-lg bg-spcm-ice text-spcm-green font-bold">Diretoria</a>
+          <a href="index.html#importancia" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">A importância da Clínica Médica</a>
+        </div>
+      </div>
+
+      <div>
+        <button type="button" onclick="toggleMobileSubmenu('mob-sub-publicacoes', 'mob-icon-publicacoes')" class="w-full flex items-center justify-between py-2.5 px-3 rounded-lg hover:bg-spcm-ice text-left">
+          <span>Publicações</span>
+          <i id="mob-icon-publicacoes" data-lucide="chevron-down" class="w-4 h-4 transition-transform"></i>
+        </button>
+        <div id="mob-sub-publicacoes" class="hidden pl-5 pr-2 py-1 space-y-1 text-xs font-medium text-slate-700 border-l-2 border-spcm-green ml-3">
+          <a href="index.html#jornal" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Jornal da SPCM</a>
+          <a href="index.html#publicacoes" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Artigos e Opiniões</a>
+          <a href="index.html#submissao" class="block py-2 px-3 rounded-lg hover:bg-spcm-ice">Submissão de Artigos</a>
+        </div>
+      </div>
+
+      <a href="index.html#eventos" class="block py-2.5 px-3 rounded-lg hover:bg-spcm-ice">Eventos</a>
+      <a href="especialistas.html" class="block py-2.5 px-3 rounded-lg hover:bg-spcm-ice">Especialistas</a>
+      <a href="index.html#ligas" class="block py-2.5 px-3 rounded-lg hover:bg-spcm-ice">Ligas</a>
+    </div>
+
+    <div class="filete-tricolor"></div>
+  </header>
+
+  <!-- BANNER INTERNO COM TÍTULO DINÂMICO DO PERÍODO -->
+  <section class="bg-medical-pattern text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-16">
+      <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs text-white/70 mb-4 font-medium">
+        <a href="index.html" class="hover:text-white transition">Início</a>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        <span>A Sociedade</span>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        <a href="diretoria.html" class="hover:text-white transition">Diretoria</a>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        <span id="breadcrumb-bienio" class="text-spcm-gold font-semibold">Gestão 2021–2023</span>
+      </nav>
+
+      <div class="max-w-3xl space-y-4">
+        <span class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-3 py-1 rounded-full text-xs font-bold tracking-wider text-spcm-gold uppercase">
+          <i data-lucide="folder-archive" class="w-3.5 h-3.5"></i>
+          <span>Memória Institucional · Diretoria Anterior</span>
+        </span>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+          Diretoria · <span id="hero-bienio" class="text-spcm-gold">Gestão 2021–2023</span>
+        </h1>
+        <p id="hero-resumo" class="font-serif text-base sm:text-lg text-white/90 leading-relaxed">
+          Registro histórico dos membros que integraram a diretoria fundadora da Sociedade Pernambucana de Clínica Médica neste período.
+        </p>
+      </div>
+    </div>
+    <div class="filete-tricolor"></div>
+  </section>
+
+  <!-- BARRA DE NAVEGAÇÃO: BOTÃO GESTÃO ATUAL + INDICADOR DO PERÍODO ACESSADO -->
+  <div class="bg-spcm-ice border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex flex-wrap items-center gap-2.5">
+        <a href="diretoria.html" class="bg-white hover:bg-spcm-green hover:text-white hover:border-spcm-green text-spcm-navy border border-slate-300 text-xs font-bold px-4 py-2 rounded-lg transition flex items-center gap-1.5 shadow-2xs">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span>Gestão Atual</span>
+        </a>
+
+        <span id="barra-bienio-ativo" class="bg-spcm-navy text-white text-xs font-bold px-4 py-2 rounded-lg shadow-xs flex items-center gap-1.5">
+          <i data-lucide="history" class="w-3.5 h-3.5 text-spcm-gold"></i>
+          <span>Gestão 2021–2023</span>
+        </span>
+
+        <a href="#outras-gestoes" class="bg-white hover:bg-slate-100 text-spcm-navy border border-slate-300 text-xs font-bold px-4 py-2 rounded-lg transition">
+          Outras Gestões Anteriores
+        </a>
+      </div>
+
+      <span class="font-slab font-bold text-xs sm:text-sm text-slate-600">
+        Arquivo Histórico · SPCM
+      </span>
+    </div>
+  </div>
+
+  <!-- COMPOSIÇÃO DA DIRETORIA DESTE PERÍODO -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+      
+      <!-- Bloco A: Diretoria Executiva -->
+      <div>
+        <div class="mb-8 border-b border-slate-200 pb-4">
+          <span id="subtitulo-executiva" class="text-xs font-bold uppercase tracking-widest text-spcm-green">
+            Composição Histórica · Gestão 2021–2023
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Diretoria Executiva</h2>
+        </div>
+
+        <div id="grid-executiva" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+
+      <!-- Bloco B: Diretorias Setoriais (Oculta automaticamente se não houver membros) -->
+      <div id="bloco-setorial">
+        <div class="mb-8 border-b border-slate-200 pb-4">
+          <span id="subtitulo-setorial" class="text-xs font-bold uppercase tracking-widest text-spcm-green">
+            Comissões e Diretorias · Gestão 2021–2023
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Diretorias Setoriais</h2>
+        </div>
+
+        <div id="grid-setorial" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OUTRAS GESTÕES ANTERIORES & RETORNO -->
+  <section id="outras-gestoes" class="py-16 bg-spcm-ice border-t border-slate-200/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Navegação Histórica</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Outras Gestões da SPCM</h2>
+        </div>
+        <a href="diretoria.html" class="inline-flex items-center gap-2 bg-spcm-green hover:bg-spcm-greenHover text-white text-xs font-bold px-5 py-3 rounded-lg transition self-start sm:self-auto">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>Voltar para a Gestão Atual</span>
+        </a>
+      </div>
+
+      <div id="grid-outras-gestoes" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Rodapé Institucional -->
+  <footer id="contato" class="bg-spcm-navyDark text-white/85">
+    <div class="filete-tricolor"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        
+        <div class="md:col-span-5 space-y-4">
+          <div class="inline-block bg-white px-4 py-2.5 rounded-lg">
+            <span class="font-slab font-bold text-xl text-spcm-navy tracking-tight">SPCM</span>
+            <span class="block text-[10px] font-bold text-spcm-navy uppercase">Sociedade Pernambucana de Clínica Médica</span>
+          </div>
+          <p class="font-serif text-sm text-white/80 leading-relaxed">
+            <strong>Sociedade Pernambucana de Clínica Médica (SPCM)</strong> · Filiada à Sociedade Brasileira de Clínica Médica (SBCM). Promovendo a excelência da Medicina Interna em Pernambuco.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-3 text-sm">
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs">Navegação</h4>
+          <ul class="space-y-2 text-white/75">
+            <li><a href="diretoria.html" class="hover:text-spcm-gold transition">Diretoria</a></li>
+            <li><a href="index.html#publicacoes" class="hover:text-spcm-gold transition">Ciência, Evidência e Opinião</a></li>
+            <li><a href="index.html#eventos" class="hover:text-spcm-gold transition">Congressos e Agenda</a></li>
+            <li><a href="especialistas.html" class="hover:text-spcm-gold transition">Especialistas</a></li>
+            <li><a href="index.html#ligas" class="hover:text-spcm-gold transition">Ligas</a></li>
+            <li><a href="index.html#seja-socio" class="hover:text-spcm-gold transition">Seja Sócio</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-3 text-sm">
+          <h4 class="font-bold text-white uppercase tracking-wider text-xs">Secretaria e Contato</h4>
+          <ul class="space-y-2.5 text-white/80">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-spcm-gold shrink-0 mt-1"></i>
+              <span>Rua Oswaldo Cruz, 393 — Boa Vista, Recife/PE · CEP 50070-360</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="mail" class="w-4 h-4 text-spcm-gold shrink-0"></i>
+              <a href="mailto:spcm.oficial@gmail.com" class="hover:text-white underline">spcm.oficial@gmail.com</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="instagram" class="w-4 h-4 text-spcm-gold shrink-0"></i>
+              <a href="https://instagram.com/spcmoficial" target="_blank" rel="noopener" class="hover:text-white">@spcmoficial</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/60">
+        <p>© 2026 Sociedade Pernambucana de Clínica Médica (SPCM). Todos os direitos reservados.</p>
+        <p>Regional Oficial SBCM · Pernambuco</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       ██████████████████  EDITE APENAS ESTA SEÇÃO ABAIXO  ██████████████████
+       ===================================================================== -->
+  <script>
+    // [PONTO DE EDIÇÃO 1] -> IDENTIFICAÇÃO DO PERÍODO DESTA PÁGINA
+    // Ao alterar este texto, todos os títulos da página são atualizados automaticamente.
+    const BIENIO_GESTAO = "Gestão 2021–2023";
+    const RESUMO_GESTAO = "Diretoria fundadora responsável pela estruturação institucional da Sociedade Pernambucana de Clínica Médica, credenciamento junto à SBCM e realização do I Congresso Pernambucano.";
+
+    // [PONTO DE EDIÇÃO 2] -> LISTA DE MEMBROS DESTA DIRETORIA
+    // Opções para "nucleo": "Executiva" (cargos principais) ou "Setorial" (comissões).
+    // Mantenha as aspas e a vírgula no final de cada linha.
+    const MEMBROS_GESTAO_ANTERIOR = [
+      { nome: "Dr. Marcus Villander Barros de Oliveira Sá", cargo: "Presidente da SPCM", nucleo: "Executiva", destaque: true },
+      { nome: "Dr. Flávio José Siqueira Pacheco", cargo: "Vice-Presidente da SPCM", nucleo: "Executiva", destaque: true },
+      { nome: "Dr. Gustavo Miranda", cargo: "Tesoureiro", nucleo: "Executiva", destaque: false },
+      { nome: "Dr. Jorge Carvalho", cargo: "Secretário", nucleo: "Executiva", destaque: false }
+    ];
+
+    // [PONTO DE EDIÇÃO 3] -> CARDS DE OUTRAS GESTÕES ANTERIORES NO RODAPÉ DA PÁGINA
+    const OUTRAS_GESTOES = [
+      {
+        periodo: "Gestão 2024–2025",
+        titulo: "Diretoria · Gestão 2024–2025",
+        resumo: "Consolidação estadual da regional SBCM-PE, integração com residências médicas e realização do II CPCM.",
+        arquivoSubpagina: "diretoria-2024-2025.html"
+      },
+      {
+        periodo: "Gestão 2021–2023",
+        titulo: "Diretoria · Gestão 2021–2023",
+        resumo: "Fundação da Sociedade Pernambucana de Clínica Médica, credenciamento institucional junto à SBCM e realização do I CPCM.",
+        arquivoSubpagina: "diretoria-2021-2023.html"
+      }
+    ];
+    // =====================================================================
+    // ██████████████████  FIM DA ÁREA DE EDIÇÃO MANUAL  ███████████████████
+    // =====================================================================
+
+    document.getElementById('page-title').textContent = `Diretoria · ${BIENIO_GESTAO} | SPCM`;
+    document.getElementById('breadcrumb-bienio').textContent = BIENIO_GESTAO;
+    document.getElementById('hero-bienio').textContent = BIENIO_GESTAO;
+    document.getElementById('hero-resumo').textContent = RESUMO_GESTAO;
+    document.getElementById('barra-bienio-ativo').innerHTML = `<i data-lucide="history" class="w-3.5 h-3.5 text-spcm-gold"></i><span>${BIENIO_GESTAO}</span>`;
+    document.getElementById('subtitulo-executiva').textContent = `Composição Histórica · ${BIENIO_GESTAO}`;
+    document.getElementById('subtitulo-setorial').textContent = `Comissões e Diretorias · ${BIENIO_GESTAO}`;
+
+    function obterIniciais(nomeCompleto) {
+      const limpo = nomeCompleto.replace(/^Dr(a)?\.\s*/i, '').trim();
+      const partes = limpo.split(/\s+/);
+      if (partes.length === 1) return partes[0].substring(0, 2).toUpperCase();
+      return (partes[0][0] + partes[partes.length - 1][0]).toUpperCase();
+    }
+
+    const gridExecutiva = document.getElementById('grid-executiva');
+    const executivaMembros = MEMBROS_GESTAO_ANTERIOR.filter(m => m.nucleo === "Executiva");
+
+    executivaMembros.forEach(membro => {
+      const borda = membro.destaque ? 'border-t-4 border-t-spcm-gold bg-spcm-ice/40' : 'border-t-4 border-t-spcm-navy bg-white';
+      const avatarBg = membro.destaque ? 'bg-spcm-navy text-spcm-gold' : 'bg-spcm-navy text-white';
+
+      gridExecutiva.innerHTML += `
+        <article class="rounded-xl border border-slate-200 ${borda} p-6 shadow-xs flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full ${avatarBg} font-slab font-bold text-sm flex items-center justify-center shrink-0">
+            ${obterIniciais(membro.nome)}
+          </div>
+          <div>
+            <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-spcm-green mb-0.5">
+              ${membro.cargo}
+            </span>
+            <h3 class="font-bold text-base sm:text-lg text-spcm-navy leading-snug">
+              ${membro.nome}
+            </h3>
+          </div>
+        </article>
+      `;
+    });
+
+    const blocoSetorial = document.getElementById('bloco-setorial');
+    const gridSetorial = document.getElementById('grid-setorial');
+    const setoriaisMembros = MEMBROS_GESTAO_ANTERIOR.filter(m => m.nucleo !== "Executiva");
+
+    if (setoriaisMembros.length === 0) {
+      blocoSetorial.classList.add('hidden');
+    } else {
+      setoriaisMembros.forEach(membro => {
+        gridSetorial.innerHTML += `
+          <article class="bg-white rounded-xl border border-slate-200 p-5 shadow-xs flex flex-col justify-between space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-spcm-ice text-spcm-navy">
+                ${BIENIO_GESTAO}
+              </span>
+              <div class="w-9 h-9 rounded-full bg-spcm-navy/10 text-spcm-navy font-slab font-bold text-xs flex items-center justify-center shrink-0">
+                ${obterIniciais(membro.nome)}
+              </div>
+            </div>
+            <div>
+              <h3 class="font-bold text-base text-spcm-navy leading-snug">${membro.nome}</h3>
+              <p class="text-xs font-semibold text-spcm-green mt-1">${membro.cargo}</p>
+            </div>
+          </article>
+        `;
+      });
+    }
+
+    const gridOutras = document.getElementById('grid-outras-gestoes');
+    OUTRAS_GESTOES.forEach(gestao => {
+      const ehPaginaAtual = gestao.periodo === BIENIO_GESTAO;
+      gridOutras.innerHTML += `
+        <article class="bg-white rounded-xl border ${ehPaginaAtual ? 'border-spcm-navy ring-1 ring-spcm-navy/20' : 'border-slate-200'} p-6 shadow-xs flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <span class="inline-flex items-center gap-1.5 bg-spcm-navy/10 text-spcm-navy text-xs font-bold px-3 py-1 rounded-full">
+              <i data-lucide="folder-archive" class="w-3.5 h-3.5"></i>
+              <span>${gestao.periodo}</span>
+            </span>
+            <h3 class="font-bold text-lg text-spcm-navy leading-snug">${gestao.titulo}</h3>
+            <p class="font-serif text-sm text-slate-600 leading-relaxed">${gestao.resumo}</p>
+          </div>
+          <div class="pt-3 border-t border-slate-100">
+            ${ehPaginaAtual
+              ? `<span class="text-xs font-bold text-spcm-navy">● Você está visualizando esta gestão</span>`
+              : `<a href="${gestao.arquivoSubpagina}" class="inline-flex items-center gap-1.5 text-xs font-bold text-spcm-green hover:underline">
+                  <span>Ver composição completa</span>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>`
+            }
+          </div>
+        </article>
+      `;
+    });
+
+    lucide.createIcons();
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    function toggleMobileSubmenu(submenuId, iconId) {
+      const submenu = document.getElementById(submenuId);
+      const icon = document.getElementById(iconId);
+      submenu.classList.toggle('hidden');
+      icon.classList.toggle('rotate-180');
+    }
+  </script>
+</body>
+</html>
