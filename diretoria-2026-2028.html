@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diretoria | SPCM - Sociedade Pernambucana de Clínica Médica</title>
-  <meta name="description" content="Conheça a Diretoria atual e o histórico de gestões anteriores da Sociedade Pernambucana de Clínica Médica (SPCM / SBCM-PE)." />
+  <title id="page-title">Diretoria · Biênio 2021–2022 | SPCM</title>
+  <meta name="description" content="Registro histórico da composição da Diretoria da Sociedade Pernambucana de Clínica Médica (SPCM / SBCM-PE)." />
 
   <!-- Google Fonts: Montserrat, Roboto Slab e Source Serif 4 -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,13 +80,12 @@
   </div>
 
   <!-- =====================================================================
-       CABEÇALHO PADRÃO SPCM (Idêntico ao index.html)
+       CABEÇALHO PADRÃO SPCM (Idêntico em todas as páginas)
        ===================================================================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-20">
         
-        <!-- Logo Oficial + Fallback Tipográfico -->
         <a href="index.html" class="flex items-center gap-3 group shrink-0">
           <img 
             src="./logo-spcm.png" 
@@ -107,10 +106,8 @@
           </div>
         </a>
 
-        <!-- Menu Desktop com Submenus Suspensos (Hover) -->
+        <!-- Menu Desktop -->
         <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-spcm-navy" aria-label="Menu principal">
-          
-          <!-- Dropdown 1: A Sociedade -->
           <div class="relative group py-6">
             <button type="button" class="inline-flex items-center gap-1.5 text-spcm-green font-bold transition cursor-pointer">
               <span>A Sociedade</span>
@@ -135,7 +132,6 @@
             </div>
           </div>
 
-          <!-- Dropdown 2: Publicações -->
           <div class="relative group py-6">
             <button type="button" class="inline-flex items-center gap-1.5 hover:text-spcm-green transition cursor-pointer">
               <span>Publicações</span>
@@ -165,7 +161,6 @@
           <a href="index.html#ligas" class="hover:text-spcm-green transition">Ligas</a>
         </nav>
 
-        <!-- Botão Seja Sócio + Botão Mobile -->
         <div class="flex items-center gap-3">
           <a 
             href="index.html#seja-socio"
@@ -220,122 +215,115 @@
     <div class="filete-tricolor"></div>
   </header>
 
-  <!-- BANNER INTERNO DA PÁGINA -->
+  <!-- BANNER INTERNO COM TÍTULO DINÂMICO DO BIÊNIO -->
   <section class="bg-medical-pattern text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-16">
-      <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-white/70 mb-4 font-medium">
+      <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs text-white/70 mb-4 font-medium">
         <a href="index.html" class="hover:text-white transition">Início</a>
         <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
         <span>A Sociedade</span>
         <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-        <span class="text-spcm-gold font-semibold">Diretoria</span>
+        <a href="diretoria.html" class="hover:text-white transition">Diretoria</a>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+        <span id="breadcrumb-bienio" class="text-spcm-gold font-semibold">Biênio 2021–2022</span>
       </nav>
 
       <div class="max-w-3xl space-y-4">
         <span class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-3 py-1 rounded-full text-xs font-bold tracking-wider text-spcm-gold uppercase">
-          Governança Institucional · Regional SBCM-PE
+          <i data-lucide="folder-archive" class="w-3.5 h-3.5"></i>
+          <span>Memória Institucional · Diretoria Anterior</span>
         </span>
         <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
-          Diretoria da Sociedade Pernambucana de Clínica Médica
+          Diretoria · <span id="hero-bienio" class="text-spcm-gold">Biênio 2021–2022</span>
         </h1>
-        <p class="font-serif text-base sm:text-lg text-white/90 leading-relaxed">
-          Composição da gestão atual e registro histórico das diretorias anteriores que construíram e fortalecem a Clínica Médica em Pernambuco.
+        <p id="hero-resumo" class="font-serif text-base sm:text-lg text-white/90 leading-relaxed">
+          Registro histórico dos membros que integraram a diretoria da Sociedade Pernambucana de Clínica Médica neste período.
         </p>
       </div>
     </div>
     <div class="filete-tricolor"></div>
   </section>
 
-  <!-- BARRA DE NAVEGAÇÃO ENTRE DIRETORIA ATUAL E ANTERIORES -->
+  <!-- BARRA DE NAVEGAÇÃO: BOTÃO GESTÃO ATUAL + INDICADOR DO BIÊNIO ACESSADO -->
   <div class="bg-spcm-ice border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
-      <div class="flex flex-wrap items-center gap-2">
-        <a href="#diretoria-atual" class="bg-spcm-navy text-white text-xs font-bold px-4 py-2 rounded-lg shadow-xs">
-          Diretoria 2026-2028
+      <div class="flex flex-wrap items-center gap-2.5">
+        <!-- Botão de retorno para a Gestão Vigente -->
+        <a href="diretoria.html" class="bg-white hover:bg-spcm-green hover:text-white hover:border-spcm-green text-spcm-navy border border-slate-300 text-xs font-bold px-4 py-2 rounded-lg transition flex items-center gap-1.5 shadow-2xs">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span>Gestão Atual</span>
         </a>
-        </div>
-      <span id="periodo-gestao-badge" class="font-slab font-bold text-xs sm:text-sm text-spcm-navy">
-        SPCM / SBCM-PE
+
+        <!-- Selo em destaque mostrando qual biênio histórico está aberto -->
+        <span id="barra-bienio-ativo" class="bg-spcm-navy text-white text-xs font-bold px-4 py-2 rounded-lg shadow-xs flex items-center gap-1.5">
+          <i data-lucide="history" class="w-3.5 h-3.5 text-spcm-gold"></i>
+          <span>Biênio 2021–2022</span>
+        </span>
+
+        <!-- Atalho para outras gestões -->
+        <a href="#outras-gestoes" class="bg-white hover:bg-slate-100 text-spcm-navy border border-slate-300 text-xs font-bold px-4 py-2 rounded-lg transition">
+          Outras Gestões Anteriores
+        </a>
+      </div>
+
+      <span class="font-slab font-bold text-xs sm:text-sm text-slate-600">
+        Arquivo Histórico · SPCM
       </span>
     </div>
   </div>
 
   <!-- =====================================================================
-       SEÇÃO 1: DIRETORIA ATUAL
+       COMPOSIÇÃO DA DIRETORIA DESTE BIÊNIO (Sem o termo "Gestão Vigente")
        ===================================================================== -->
-  <section id="diretoria-atual" class="py-16 bg-white">
+  <section class="py-16 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
       
       <!-- Bloco A: Diretoria Executiva -->
       <div>
         <div class="mb-8 border-b border-slate-200 pb-4">
-          <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Biênio 2026-2028</span>
+          <span id="subtitulo-executiva" class="text-xs font-bold uppercase tracking-widest text-spcm-green">
+            Composição Histórica · Biênio 2021–2022
+          </span>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Diretoria Executiva</h2>
         </div>
 
-        <!-- Preenchido automaticamente pela lista DIRETORIA_ATUAL (núcleo: "Executiva") -->
         <div id="grid-executiva" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
       </div>
 
-      <!-- Bloco B: Diretorias Setoriais e Comissões -->
-      <div>
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 border-b border-slate-200 pb-5">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Áreas de Atuação</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Diretorias Setoriais</h2>
-          </div>
-
-          <!-- Filtros por Núcleo -->
-          <div class="flex flex-wrap gap-2" id="nucleo-filters">
-            <button data-nucleo="all" class="nucleo-btn bg-spcm-navy text-white text-xs font-bold px-3.5 py-2 rounded-lg transition cursor-pointer">
-              Todas
-            </button>
-            <button data-nucleo="Científica" class="nucleo-btn bg-spcm-ice text-spcm-navy hover:bg-slate-200 text-xs font-bold px-3.5 py-2 rounded-lg transition cursor-pointer">
-              Científica
-            </button>
-            <button data-nucleo="Eventos" class="nucleo-btn bg-spcm-ice text-spcm-navy hover:bg-slate-200 text-xs font-bold px-3.5 py-2 rounded-lg transition cursor-pointer">
-              Eventos & Captação
-            </button>
-            <button data-nucleo="Jovem Clínico" class="nucleo-btn bg-spcm-ice text-spcm-navy hover:bg-slate-200 text-xs font-bold px-3.5 py-2 rounded-lg transition cursor-pointer">
-              Jovem Clínico
-            </button>
-            <button data-nucleo="Comunicação" class="nucleo-btn bg-spcm-ice text-spcm-navy hover:bg-slate-200 text-xs font-bold px-3.5 py-2 rounded-lg transition cursor-pointer">
-              Comunicação
-            </button>
-            <button data-nucleo="Expansão" class="nucleo-btn bg-spcm-ice text-spcm-navy hover:bg-slate-200 text-xs font-bold px-3.5 py-2 rounded-lg transition cursor-pointer">
-              Interiorização & Interestadual
-            </button>
-          </div>
+      <!-- Bloco B: Diretorias Setoriais (Oculta automaticamente se não houver membros) -->
+      <div id="bloco-setorial">
+        <div class="mb-8 border-b border-slate-200 pb-4">
+          <span id="subtitulo-setorial" class="text-xs font-bold uppercase tracking-widest text-spcm-green">
+            Comissões e Diretorias · Biênio 2021–2022
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Diretorias Setoriais</h2>
         </div>
 
-        <!-- Preenchido automaticamente pela lista DIRETORIA_ATUAL (demais núcleos) -->
         <div id="grid-setorial" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
       </div>
 
     </div>
   </section>
 
-  <!-- =====================================================================
-       SEÇÃO 2: DIRETORIAS ANTERIORES (SUBPÁGINAS)
-       ===================================================================== -->
-  <section id="diretorias-anteriores" class="py-16 bg-spcm-ice border-t border-slate-200/90">
+  <!-- OUTRAS GESTÕES ANTERIORES & RETORNO -->
+  <section id="outras-gestoes" class="py-16 bg-spcm-ice border-t border-slate-200/90">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl mb-10">
-        <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Memória Institucional</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Diretorias Anteriores</h2>
-        <p class="font-serif text-slate-600 text-base mt-2">
-          Acesse o registro histórico das gestões anteriores da Sociedade Pernambucana de Clínica Médica.
-        </p>
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-spcm-green">Navegação Histórica</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-spcm-navy mt-1">Outras Gestões da SPCM</h2>
+        </div>
+        <a href="diretoria.html" class="inline-flex items-center gap-2 bg-spcm-green hover:bg-spcm-greenHover text-white text-xs font-bold px-5 py-3 rounded-lg transition self-start sm:self-auto">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>Voltar para a Gestão Atual</span>
+        </a>
       </div>
 
-      <!-- Cards das Gestões Passadas (preenchidos via DIRETORIAS_ANTERIORES) -->
-      <div id="grid-anteriores" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <div id="grid-outras-gestoes" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       RODAPÉ PADRÃO SPCM (Idêntico ao index.html)
-       ===================================================================== -->
+  <!-- Rodapé Institucional -->
   <footer id="contato" class="bg-spcm-navyDark text-white/85">
     <div class="filete-tricolor"></div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -391,77 +379,54 @@
   </footer>
 
   <!-- =====================================================================
-       ÁREA DE EDIÇÃO FÁCIL DOS MEMBROS (Altere apenas os textos entre aspas)
+       ██████████████████  EDITE APENAS ESTA SEÇÃO ABAIXO  ██████████████████
        ===================================================================== -->
   <script>
-    // 1. IDENTIFICAÇÃO DO PERÍODO DA GESTÃO ATUAL
-    const GESTAO_ATUAL_TITULO = "Gestão Atual · SPCM / SBCM-PE";
+    // [PONTO DE EDIÇÃO 1] -> IDENTIFICAÇÃO DO BIÊNIO DESTA PÁGINA
+    // Ao alterar aqui, todos os títulos da página mudam automaticamente.
+    const BIENIO_GESTAO = "Biênio 2021–2022";
+    const RESUMO_GESTAO = "Diretoria fundadora responsável pela estruturação institucional da Sociedade Pernambucana de Clínica Médica e credenciamento junto à SBCM.";
 
-    // 2. LISTA DE MEMBROS DA DIRETORIA ATUAL
-    // Opções válidas para "nucleo":
-    // "Executiva" | "Científica" | "Eventos" | "Jovem Clínico" | "Comunicação" | "Expansão"
-    const DIRETORIA_ATUAL = [
-      // --- DIRETORIA EXECUTIVA E PRESIDÊNCIA ---
-      { nome: "Dr. Gustavo Miranda", cargo: "Presidente da SPCM", nucleo: "Executiva", destaque: true },
-      { nome: "Dra. Christyanne Rodrigues", cargo: "Vice-Presidente da SPCM", nucleo: "Executiva", destaque: true },
-      { nome: "Dr. Jorge Carvalho", cargo: "Presidente do Congresso (CPCM)", nucleo: "Executiva", destaque: false },
-      { nome: "Dra. Marcela Santos", cargo: "2ª Secretária", nucleo: "Executiva", destaque: false },
-      { nome: "Dr. Matheus Menor", cargo: "1º Tesoureiro", nucleo: "Executiva", destaque: false },
-      { nome: "Dra. Beatriz Rocha", cargo: "2ª Tesoureira", nucleo: "Executiva", destaque: false },
-      { nome: "Dr. Marcus Villander", cargo: "Diretor de Relações Institucionais", nucleo: "Executiva", destaque: false },
-
-      // --- DIRETORIA CIENTÍFICA ---
-      { nome: "Dra. Jeniffer Lopes", cargo: "Diretora Científica", nucleo: "Científica", destaque: false },
-      { nome: "Dr. Flávio Pacheco", cargo: "Diretor Científico", nucleo: "Científica", destaque: false },
-      { nome: "Dra. Amanda Brito", cargo: "Diretora Científica", nucleo: "Científica", destaque: false },
-      { nome: "Dr. Adrian Sial", cargo: "Diretor Científico", nucleo: "Científica", destaque: false },
-      { nome: "Dra. Alice Marcelle", cargo: "Diretora Científica", nucleo: "Científica", destaque: false },
-
-      // --- INTERIORIZAÇÃO & RELAÇÕES INTERESTADUAIS ---
-      { nome: "Dr. João Tavares", cargo: "Diretor de Interiorização", nucleo: "Expansão", destaque: false },
-      { nome: "Dr. Matheus Ribeiro", cargo: "Diretor de Interiorização", nucleo: "Expansão", destaque: false },
-      { nome: "Dr. Eric Crevanzi", cargo: "Diretor de Relações Interestaduais", nucleo: "Expansão", destaque: false },
-      { nome: "Dra. Miriam Baié", cargo: "Diretora de Relações Interestaduais", nucleo: "Expansão", destaque: false },
-
-      // --- EVENTOS & CAPTAÇÃO ---
-      { nome: "Dra. Vitória Barros", cargo: "Diretora de Eventos", nucleo: "Eventos", destaque: false },
-      { nome: "Dr. Igor Melo", cargo: "Diretor de Eventos", nucleo: "Eventos", destaque: false },
-      { nome: "Dr. Flávio Medeiros", cargo: "Diretor de Eventos", nucleo: "Eventos", destaque: false },
-      { nome: "Dr. Erick Pordeus", cargo: "Diretor de Captação", nucleo: "Eventos", destaque: false },
-      { nome: "Dr. Charley Vaz", cargo: "Diretor de Captação", nucleo: "Eventos", destaque: false },
-
-      // --- DESENVOLVIMENTO DO JOVEM CLÍNICO ---
-      { nome: "Dr. Mario Almeida", cargo: "Diretor de Desenvolvimento do Jovem Clínico", nucleo: "Jovem Clínico", destaque: false },
-      { nome: "Dra. Bianca Castelo Branco", cargo: "Diretora de Desenvolvimento do Jovem Clínico", nucleo: "Jovem Clínico", destaque: false },
-      { nome: "Dr. Lucas Santos", cargo: "Diretor de Desenvolvimento do Jovem Clínico", nucleo: "Jovem Clínico", destaque: false },
-
-      // --- COMUNICAÇÃO ---
-      { nome: "Dr. Thiago Silva", cargo: "Diretor de Comunicação", nucleo: "Comunicação", destaque: false },
-      { nome: "Dra. Maria Beatriz Esteves", cargo: "Diretora de Comunicação", nucleo: "Comunicação", destaque: false }
+    // [PONTO DE EDIÇÃO 2] -> MEMBROS DESTA GESTÃO ANTERIOR
+    // Use nucleo: "Executiva" para cargos principais e "Setorial" para os demais.
+    const MEMBROS_GESTAO_ANTERIOR = [
+      { nome: "Dr(a). [Nome do Presidente]", cargo: "Presidente da SPCM", nucleo: "Executiva", destaque: true },
+      { nome: "Dr(a). [Nome do Vice-Presidente]", cargo: "Vice-Presidente da SPCM", nucleo: "Executiva", destaque: true },
+      { nome: "Dr(a). [Nome do 1º Secretário]", cargo: "1º Secretário(a)", nucleo: "Executiva", destaque: false },
+      { nome: "Dr(a). [Nome do 2º Secretário]", cargo: "2º Secretário(a)", nucleo: "Executiva", destaque: false },
+      { nome: "Dr(a). [Nome do 1º Tesoureiro]", cargo: "1º Tesoureiro(a)", nucleo: "Executiva", destaque: false },
+      { nome: "Dr(a). [Nome do 2º Tesoureiro]", cargo: "2º Tesoureiro(a)", nucleo: "Executiva", destaque: false },
+      { nome: "Dr(a). [Nome do Dir. Científico]", cargo: "Diretor(a) Científico(a)", nucleo: "Setorial", destaque: false }
     ];
 
-    // 3. LISTA DE DIRETORIAS ANTERIORES (SUBPÁGINAS)
-    const DIRETORIAS_ANTERIORES = [
+    // [PONTO DE EDIÇÃO 3] -> OUTRAS GESTÕES PARA APARECEREM NO RODAPÉ DA PÁGINA
+    const OUTRAS_GESTOES = [
       {
-        periodo: "Gestão 2023 – 2025",
-        titulo: "Diretoria Executiva · Biênio 2023–2025",
-        resumo: "Consolidação estadual da regional SBCM-PE, integração com residências médicas e realização do II Congresso Pernambucano de Clínica Médica.",
+        periodo: "Biênio 2023–2025",
+        titulo: "Diretoria · Biênio 2023–2025",
+        resumo: "Consolidação estadual da regional SBCM-PE, integração com residências médicas e realização do II CPCM.",
         arquivoSubpagina: "diretoria-2023-2025.html"
       },
       {
-        periodo: "Gestão 2021 – 2023",
-        titulo: "Diretoria Fundadora · Biênio 2021–2023",
-        resumo: "Fundação da Sociedade Pernambucana de Clínica Médica, credenciamento institucional junto à SBCM e realização do I CPCM.",
-        arquivoSubpagina: "diretoria-2021-2023.html"
+        periodo: "Biênio 2021–2022",
+        titulo: "Diretoria · Biênio 2021–2022",
+        resumo: "Fundação da Sociedade Pernambucana de Clínica Médica e realização do I Congresso Pernambucano.",
+        arquivoSubpagina: "diretoria-2021-2022.html"
       }
     ];
-
     // =====================================================================
-    // MOTOR AUTOMÁTICO DE RENDERIZAÇÃO (Não precisa alterar abaixo desta linha)
+    // ██████████████████  FIM DA ÁREA DE EDIÇÃO MANUAL  ███████████████████
     // =====================================================================
-    document.getElementById('periodo-gestao-badge').textContent = GESTAO_ATUAL_TITULO;
 
-    // Gera iniciais automaticamente ignorando "Dr." e "Dra."
+    // Preenche automaticamente todos os títulos com o BIENIO_GESTAO definido acima
+    document.getElementById('page-title').textContent = `Diretoria · ${BIENIO_GESTAO} | SPCM`;
+    document.getElementById('breadcrumb-bienio').textContent = BIENIO_GESTAO;
+    document.getElementById('hero-bienio').textContent = BIENIO_GESTAO;
+    document.getElementById('hero-resumo').textContent = RESUMO_GESTAO;
+    document.getElementById('barra-bienio-ativo').innerHTML = `<i data-lucide="history" class="w-3.5 h-3.5 text-spcm-gold"></i><span>${BIENIO_GESTAO}</span>`;
+    document.getElementById('subtitulo-executiva').textContent = `Composição Histórica · ${BIENIO_GESTAO}`;
+    document.getElementById('subtitulo-setorial').textContent = `Comissões e Diretorias · ${BIENIO_GESTAO}`;
+
     function obterIniciais(nomeCompleto) {
       const limpo = nomeCompleto.replace(/^Dr(a)?\.\s*/i, '').trim();
       const partes = limpo.split(/\s+/);
@@ -471,15 +436,15 @@
 
     // Renderiza Diretoria Executiva
     const gridExecutiva = document.getElementById('grid-executiva');
-    const executivaMembros = DIRETORIA_ATUAL.filter(m => m.nucleo === "Executiva");
+    const executivaMembros = MEMBROS_GESTAO_ANTERIOR.filter(m => m.nucleo === "Executiva");
 
     executivaMembros.forEach(membro => {
       const borda = membro.destaque ? 'border-t-4 border-t-spcm-gold bg-spcm-ice/40' : 'border-t-4 border-t-spcm-navy bg-white';
       const avatarBg = membro.destaque ? 'bg-spcm-navy text-spcm-gold' : 'bg-spcm-navy text-white';
 
       gridExecutiva.innerHTML += `
-        <article class="rounded-xl border border-slate-200 ${borda} p-6 shadow-xs hover:shadow-md transition flex items-center gap-4">
-          <div class="w-12 h-12 rounded-full ${avatarBg} font-slab font-bold text-sm flex items-center justify-center shrink-0 shadow-xs">
+        <article class="rounded-xl border border-slate-200 ${borda} p-6 shadow-xs flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full ${avatarBg} font-slab font-bold text-sm flex items-center justify-center shrink-0">
             ${obterIniciais(membro.nome)}
           </div>
           <div>
@@ -494,22 +459,20 @@
       `;
     });
 
-    // Renderiza Diretorias Setoriais com Filtro
+    // Renderiza Diretorias Setoriais (ou oculta o bloco se estiver vazio)
+    const blocoSetorial = document.getElementById('bloco-setorial');
     const gridSetorial = document.getElementById('grid-setorial');
-    const setoriaisMembros = DIRETORIA_ATUAL.filter(m => m.nucleo !== "Executiva");
+    const setoriaisMembros = MEMBROS_GESTAO_ANTERIOR.filter(m => m.nucleo !== "Executiva");
 
-    function renderSetoriais(filtroNucleo = 'all') {
-      gridSetorial.innerHTML = '';
-      const filtrados = filtroNucleo === 'all'
-        ? setoriaisMembros
-        : setoriaisMembros.filter(m => m.nucleo === filtroNucleo);
-
-      filtrados.forEach(membro => {
+    if (setoriaisMembros.length === 0) {
+      blocoSetorial.classList.add('hidden');
+    } else {
+      setoriaisMembros.forEach(membro => {
         gridSetorial.innerHTML += `
-          <article class="bg-white rounded-xl border border-slate-200 p-5 shadow-xs hover:border-spcm-navy/40 transition flex flex-col justify-between space-y-4">
+          <article class="bg-white rounded-xl border border-slate-200 p-5 shadow-xs flex flex-col justify-between space-y-4">
             <div class="flex items-center justify-between gap-2">
               <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-spcm-ice text-spcm-navy">
-                ${membro.nucleo}
+                ${BIENIO_GESTAO}
               </span>
               <div class="w-9 h-9 rounded-full bg-spcm-navy/10 text-spcm-navy font-slab font-bold text-xs flex items-center justify-center shrink-0">
                 ${obterIniciais(membro.nome)}
@@ -524,27 +487,12 @@
       });
     }
 
-    renderSetoriais('all');
-
-    // Eventos dos botões de filtro por núcleo
-    const nucleoButtons = document.querySelectorAll('.nucleo-btn');
-    nucleoButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        nucleoButtons.forEach(b => {
-          b.classList.remove('bg-spcm-navy', 'text-white');
-          b.classList.add('bg-spcm-ice', 'text-spcm-navy');
-        });
-        btn.classList.add('bg-spcm-navy', 'text-white');
-        btn.classList.remove('bg-spcm-ice', 'text-spcm-navy');
-        renderSetoriais(btn.getAttribute('data-nucleo'));
-      });
-    });
-
-    // Renderiza Cards das Diretorias Anteriores (Subpáginas)
-    const gridAnteriores = document.getElementById('grid-anteriores');
-    DIRETORIAS_ANTERIORES.forEach(gestao => {
-      gridAnteriores.innerHTML += `
-        <article class="bg-white rounded-xl border border-slate-200 p-6 shadow-xs hover:shadow-md transition flex flex-col justify-between space-y-5">
+    // Renderiza Cards de Outras Gestões Anteriores
+    const gridOutras = document.getElementById('grid-outras-gestoes');
+    OUTRAS_GESTOES.forEach(gestao => {
+      const ehPaginaAtual = gestao.periodo === BIENIO_GESTAO;
+      gridOutras.innerHTML += `
+        <article class="bg-white rounded-xl border ${ehPaginaAtual ? 'border-spcm-navy ring-1 ring-spcm-navy/20' : 'border-slate-200'} p-6 shadow-xs flex flex-col justify-between space-y-5">
           <div class="space-y-3">
             <span class="inline-flex items-center gap-1.5 bg-spcm-navy/10 text-spcm-navy text-xs font-bold px-3 py-1 rounded-full">
               <i data-lucide="folder-archive" class="w-3.5 h-3.5"></i>
@@ -554,16 +502,18 @@
             <p class="font-serif text-sm text-slate-600 leading-relaxed">${gestao.resumo}</p>
           </div>
           <div class="pt-3 border-t border-slate-100">
-            <a href="${gestao.arquivoSubpagina}" class="inline-flex items-center gap-1.5 text-xs font-bold text-spcm-green hover:underline">
-              <span>Ver composição completa da gestão</span>
-              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-            </a>
+            ${ehPaginaAtual
+              ? `<span class="text-xs font-bold text-spcm-navy">● Você está visualizando esta gestão</span>`
+              : `<a href="${gestao.arquivoSubpagina}" class="inline-flex items-center gap-1.5 text-xs font-bold text-spcm-green hover:underline">
+                  <span>Ver composição completa</span>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>`
+            }
           </div>
         </article>
       `;
     });
 
-    // Inicializa ícones e menu mobile
     lucide.createIcons();
 
     document.getElementById('mobile-menu-btn').addEventListener('click', () => {
